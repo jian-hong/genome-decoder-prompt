@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Neural network checkpoints measured in genomes. One raw genome is $6.11	imes10^{9}$ bits; the constrained genome is 8.2\% of it; knowledge assumes 2 bits per parameter.}
+\label{tab:models}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{Parameters} & \textbf{16-bit size} & \textbf{Raw genomes} & \textbf{Constrained genomes} & \textbf{Knowledge in raw genomes} \\
+\midrule
+Pythia-70M (measured here) & $7.04\times10^{7}$ & 0.14 GB & 0.184 & 2.2 & 0.023 \\
+Llama 2 7B & $7.00\times10^{9}$ & 14 GB & 18.3 & 224 & 2.3 \\
+Llama 2 70B & $7.00\times10^{10}$ & 140 GB & 183 & 2,235 & 22.9 \\
+GPT-3 & $1.75\times10^{11}$ & 350 GB & 458 & 5,589 & 57.3 \\
+Llama 3.1 405B & $4.05\times10^{11}$ & 810 GB & 1,061 & 12,934 & 133 \\
+DeepSeek-V3 (total) & $6.71\times10^{11}$ & 1342 GB & 1,757 & 21,428 & 220 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,2673 @@
+{
+ "zador2019": {
+  "doi": "10.1038/s41467-019-11786-6",
+  "title": "A critique of pure learning and what artificial neural networks can learn from animal brains",
+  "year": 2019,
+  "journal": "Nature Communications",
+  "authors": [
+   [
+    "Anthony M.",
+    "Zador"
+   ]
+  ],
+  "volume": "10",
+  "issue": "1",
+  "page": "3770",
+  "pmid": "31434893",
+  "abstract": "1. Nat Commun. 2019 Aug 21;10(1):3770. doi: 10.1038/s41467-019-11786-6.\n\nA critique of pure learning and what artificial neural networks can learn from \nanimal brains.\n\nZador AM(1).\n\nAuthor information:\n(1)Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, 11724, USA. \nzador@cshl.edu.\n\nArtificial neural networks (ANNs) have undergone a revolution, catalyzed by \nbetter supervised learning algorithms. However, in stark contrast to young \nanimals (including humans), training such networks requires enormous numbers of \nlabeled examples, leading to the belief that animals must rely instead mainly on \nunsupervised learning. Here we argue that most animal behavior is not the result \nof clever learning algorithms-supervised or unsupervised-but is encoded in the \ngenome. Specifically, animals are born with highly structured brain \nconnectivity, which enables them to learn very rapidly. Because the wiring \ndiagram is far too complex to be specified explicitly in the genome, it must be \ncompressed through a \"genomic bottleneck\". The genomic bottleneck suggests a \npath toward ANNs capable of rapid learning.\n\nDOI: 10.1038/s41467-019-11786-6\nPMCID: PMC6704116\nPMID: 31434893 [Indexed for MEDLINE]\n\nConflict of interest statement: The author declares no competing interests."
+ },
+ "koulakov2021": {
+  "doi": "10.1101/2021.03.16.435261",
+  "title": "Encoding innate ability through a genomic bottleneck",
+  "year": 2021,
+  "journal": "",
+  "authors": [
+   [
+    "Alexei",
+    "Koulakov"
+   ],
+   [
+    "Sergey",
+    "Shuvaev"
+   ],
+   [
+    "Divyansha",
+    "Lachi"
+   ],
+   [
+    "Anthony",
+    "Zador"
+   ]
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null
+ },
+ "shuvaev2024": {
+  "doi": "10.1073/pnas.2409160121",
+  "title": "Encoding innate ability through a genomic bottleneck",
+  "year": 2024,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Sergey",
+    "Shuvaev"
+   ],
+   [
+    "Divyansha",
+    "Lachi"
+   ],
+   [
+    "Alexei",
+    "Koulakov"
+   ],
+   [
+    "Anthony",
+    "Zador"
+   ]
+  ],
+  "volume": "121",
+  "issue": "38",
+  "page": "e2409160121",
+  "pmid": "39264740",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2024 Sep 17;121(38):e2409160121. doi: \n10.1073/pnas.2409160121. Epub 2024 Sep 12.\n\nEncoding innate ability through a genomic bottleneck.\n\nShuvaev S(1), Lachi D(1), Koulakov A(1), Zador A(1).\n\nAuthor information:\n(1)Cold Spring Harbor Laboratory, Cold Spring Harbor, NY 11724.\n\nAnimals are born with extensive innate behavioral capabilities, which arise from \nneural circuits encoded in the genome. However, the information capacity of the \ngenome is orders of magnitude smaller than that needed to specify the \nconnectivity of an arbitrary brain circuit, indicating that the rules encoding \ncircuit formation must fit through a \"genomic bottleneck\" as they pass from one \ngeneration to the next. Here, we formulate the problem of innate behavioral \ncapacity in the context of artificial neural networks in terms of lossy \ncompression of the weight matrix. We find that several standard network \narchitectures can be compressed by several orders of magnitude, yielding \npretraining performance that can approach that of the fully trained network. \nInterestingly, for complex but not for simple test problems, the genomic \nbottleneck algorithm also captures essential features of the circuit, leading to \nenhanced transfer learning to novel tasks and datasets. Our results suggest that \ncompressing a neural circuit through the genomic bottleneck serves as a \nregularizer, enabling evolution to select simple circuits that can be readily \nadapted to important real-world tasks. The genomic bottleneck also suggests how \ninnate priors can complement conventional approaches to learning in designing \nalgorithms for AI.\n\nDOI: 10.1073/pnas.2409160121\nPMCID: PMC11420173\nPMID: 39264740 [Indexed for MEDLINE]\n\nConflict of interest statement: Competing interests statement:The authors \ndeclare no competing interest."
+ },
+ "nurk2022": {
+  "doi": "10.1126/science.abj6987",
+  "title": "The complete sequence of a human genome",
+  "year": 2022,
+  "journal": "Science",
+  "authors": [
+   [
+    "Sergey",
+    "Nurk"
+   ],
+   [
+    "Sergey",
+    "Koren"
+   ],
+   [
+    "Arang",
+    "Rhie"
+   ],
+   [
+    "Mikko",
+    "Rautiainen"
+   ],
+   [
+    "Andrey V.",
+    "Bzikadze"
+   ],
+   [
+    "Alla",
+    "Mikheenko"
+   ],
+   [
+    "Mitchell R.",
+    "Vollger"
+   ],
+   [
+    "Nicolas",
+    "Altemose"
+   ],
+   [
+    "Lev",
+    "Uralsky"
+   ],
+   [
+    "Ariel",
+    "Gershman"
+   ],
+   [
+    "Sergey",
+    "Aganezov"
+   ],
+   [
+    "Savannah J.",
+    "Hoyt"
+   ],
+   [
+    "Mark",
+    "Diekhans"
+   ],
+   [
+    "Glennis A.",
+    "Logsdon"
+   ],
+   [
+    "Michael",
+    "Alonge"
+   ],
+   [
+    "Stylianos E.",
+    "Antonarakis"
+   ],
+   [
+    "Matthew",
+    "Borchers"
+   ],
+   [
+    "Gerard G.",
+    "Bouffard"
+   ],
+   [
+    "Shelise Y.",
+    "Brooks"
+   ],
+   [
+    "Gina V.",
+    "Caldas"
+   ],
+   [
+    "Nae-Chyun",
+    "Chen"
+   ],
+   [
+    "Haoyu",
+    "Cheng"
+   ],
+   [
+    "Chen-Shan",
+    "Chin"
+   ],
+   [
+    "William",
+    "Chow"
+   ],
+   [
+    "Leonardo G.",
+    "de Lima"
+   ],
+   [
+    "Philip C.",
+    "Dishuck"
+   ],
+   [
+    "Richard",
+    "Durbin"
+   ],
+   [
+    "Tatiana",
+    "Dvorkina"
+   ],
+   [
+    "Ian T.",
+    "Fiddes"
+   ],
+   [
+    "Giulio",
+    "Formenti"
+   ],
+   [
+    "Robert S.",
+    "Fulton"
+   ],
+   [
+    "Arkarachai",
+    "Fungtammasan"
+   ],
+   [
+    "Erik",
+    "Garrison"
+   ],
+   [
+    "Patrick G. S.",
+    "Grady"
+   ],
+   [
+    "Tina A.",
+    "Graves-Lindsay"
+   ],
+   [
+    "Ira M.",
+    "Hall"
+   ],
+   [
+    "Nancy F.",
+    "Hansen"
+   ],
+   [
+    "Gabrielle A.",
+    "Hartley"
+   ],
+   [
+    "Marina",
+    "Haukness"
+   ],
+   [
+    "Kerstin",
+    "Howe"
+   ],
+   [
+    "Michael W.",
+    "Hunkapiller"
+   ],
+   [
+    "Chirag",
+    "Jain"
+   ],
+   [
+    "Miten",
+    "Jain"
+   ],
+   [
+    "Erich D.",
+    "Jarvis"
+   ],
+   [
+    "Peter",
+    "Kerpedjiev"
+   ],
+   [
+    "Melanie",
+    "Kirsche"
+   ],
+   [
+    "Mikhail",
+    "Kolmogorov"
+   ],
+   [
+    "Jonas",
+    "Korlach"
+   ],
+   [
+    "Milinn",
+    "Kremitzki"
+   ],
+   [
+    "Heng",
+    "Li"
+   ],
+   [
+    "Valerie V.",
+    "Maduro"
+   ],
+   [
+    "Tobias",
+    "Marschall"
+   ],
+   [
+    "Ann M.",
+    "McCartney"
+   ],
+   [
+    "Jennifer",
+    "McDaniel"
+   ],
+   [
+    "Danny E.",
+    "Miller"
+   ],
+   [
+    "James C.",
+    "Mullikin"
+   ],
+   [
+    "Eugene W.",
+    "Myers"
+   ],
+   [
+    "Nathan D.",
+    "Olson"
+   ],
+   [
+    "Benedict",
+    "Paten"
+   ],
+   [
+    "Paul",
+    "Peluso"
+   ],
+   [
+    "Pavel A.",
+    "Pevzner"
+   ],
+   [
+    "David",
+    "Porubsky"
+   ],
+   [
+    "Tamara",
+    "Potapova"
+   ],
+   [
+    "Evgeny I.",
+    "Rogaev"
+   ],
+   [
+    "Jeffrey A.",
+    "Rosenfeld"
+   ],
+   [
+    "Steven L.",
+    "Salzberg"
+   ],
+   [
+    "Valerie A.",
+    "Schneider"
+   ],
+   [
+    "Fritz J.",
+    "Sedlazeck"
+   ],
+   [
+    "Kishwar",
+    "Shafin"
+   ],
+   [
+    "Colin J.",
+    "Shew"
+   ],
+   [
+    "Alaina",
+    "Shumate"
+   ],
+   [
+    "Ying",
+    "Sims"
+   ],
+   [
+    "Arian F. A.",
+    "Smit"
+   ],
+   [
+    "Daniela C.",
+    "Soto"
+   ],
+   [
+    "Ivan",
+    "Sovi\u0107"
+   ],
+   [
+    "Jessica M.",
+    "Storer"
+   ],
+   [
+    "Aaron",
+    "Streets"
+   ],
+   [
+    "Beth A.",
+    "Sullivan"
+   ],
+   [
+    "Fran\u00e7oise",
+    "Thibaud-Nissen"
+   ],
+   [
+    "James",
+    "Torrance"
+   ],
+   [
+    "Justin",
+    "Wagner"
+   ],
+   [
+    "Brian P.",
+    "Walenz"
+   ],
+   [
+    "Aaron",
+    "Wenger"
+   ],
+   [
+    "Jonathan M. D.",
+    "Wood"
+   ],
+   [
+    "Chunlin",
+    "Xiao"
+   ],
+   [
+    "Stephanie M.",
+    "Yan"
+   ],
+   [
+    "Alice C.",
+    "Young"
+   ],
+   [
+    "Samantha",
+    "Zarate"
+   ],
+   [
+    "Urvashi",
+    "Surti"
+   ],
+   [
+    "Rajiv C.",
+    "McCoy"
+   ],
+   [
+    "Megan Y.",
+    "Dennis"
+   ],
+   [
+    "Ivan A.",
+    "Alexandrov"
+   ],
+   [
+    "Jennifer L.",
+    "Gerton"
+   ],
+   [
+    "Rachel J.",
+    "O\u2019Neill"
+   ],
+   [
+    "Winston",
+    "Timp"
+   ],
+   [
+    "Justin M.",
+    "Zook"
+   ],
+   [
+    "Michael C.",
+    "Schatz"
+   ],
+   [
+    "Evan E.",
+    "Eichler"
+   ],
+   [
+    "Karen H.",
+    "Miga"
+   ],
+   [
+    "Adam M.",
+    "Phillippy"
+   ]
+  ],
+  "volume": "376",
+  "issue": "6588",
+  "page": "44-53",
+  "pmid": "35357919",
+  "abstract": "1. Science. 2022 Apr;376(6588):44-53. doi: 10.1126/science.abj6987. Epub 2022 Mar\n 31.\n\nThe complete sequence of a human genome.\n\nNurk S(#)(1), Koren S(#)(1), Rhie A(#)(1), Rautiainen M(#)(1), Bzikadze AV(2), \nMikheenko A(3), Vollger MR(4), Altemose N(5), Uralsky L(6)(7), Gershman A(8), \nAganezov S(9), Hoyt SJ(10), Diekhans M(11), Logsdon GA(4), Alonge M(9), \nAntonarakis SE(12), Borchers M(13), Bouffard GG(14), Brooks SY(14), Caldas \nGV(15), Chen NC(9), Cheng H(16)(17), Chin CS(18), Chow W(19), de Lima LG(13), \nDishuck PC(4), Durbin R(19)(20), Dvorkina T(3), Fiddes IT(21), Formenti \nG(22)(23), Fulton RS(24), Fungtammasan A(18), Garrison E(11)(25), Grady PGS(10), \nGraves-Lindsay TA(26), Hall IM(27), Hansen NF(28), Hartley GA(10), Haukness \nM(11), Howe K(19), Hunkapiller MW(29), Jain C(1)(30), Jain M(11), Jarvis \nED(22)(23), Kerpedjiev P(31), Kirsche M(9), Kolmogorov M(32), Korlach J(29), \nKremitzki M(26), Li H(16)(17), Maduro VV(33), Marschall T(34), McCartney AM(1), \nMcDaniel J(35), Miller DE(4)(36), Mullikin JC(14)(28), Myers EW(37), Olson \nND(35), Paten B(11), Peluso P(29), Pevzner PA(32), Porubsky D(4), Potapova \nT(13), Rogaev EI(6)(7)(38)(39), Rosenfeld JA(40), Salzberg SL(9)(41), Schneider \nVA(42), Sedlazeck FJ(43), Shafin K(11), Shew CJ(44), Shumate A(41), Sims Y(19), \nSmit AFA(45), Soto DC(44), Sovi\u0107 I(29)(46), Storer JM(45), Streets A(5)(47), \nSullivan BA(48), Thibaud-Nissen F(42), Torrance J(19), Wagner J(35), Walenz \nBP(1), Wenger A(29), Wood JMD(19), Xiao C(42), Yan SM(49), Young AC(14), Zarate \nS(9), Surti U(50), McCoy RC(49), Dennis MY(44), Alexandrov IA(3)(7)(51), Gerton \nJL(13)(52), O'Neill RJ(10), Timp W(8)(41), Zook JM(35), Schatz MC(9)(49), \nEichler EE(4)(53), Miga KH(11)(54), Phillippy AM(1).\n\nAuthor information:\n(1)Genome Informatics Section, Computational and Statistical Genomics Branch, \nNational Human Genome Research Institute, National Institutes of Health, \nBethesda, MD, USA.\n(2)Graduate Program in Bioinformatics and Systems Biology, University of \nCalifornia, San Diego, La Jolla, CA, USA.\n(3)Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, \nSaint Petersburg State University, Saint Petersburg, Russia.\n(4)Department of Genome Sciences, University of Washington School of Medicine, \nSeattle, WA, USA.\n(5)Department of Bioengineering, University of California, Berkeley, Berkeley, \nCA, USA.\n(6)Sirius University of Science and Technology, Sochi, Russia.\n(7)Vavilov Institute of General Genetics, Moscow, Russia.\n(8)Department of Molecular Biology and Genetics, Johns Hopkins University, \nBaltimore, MD, USA.\n(9)Department of Computer Science, Johns Hopkins University, Baltimore, MD, USA.\n(10)Institute for Systems Genomics and Department of Molecular and Cell Biology, \nUniversity of Connecticut, Storrs, CT, USA.\n(11)UC Santa Cruz Genomics Institute, University of California, Santa Cruz, \nSanta Cruz, CA, USA.\n(12)University of Geneva Medical School, Geneva, Switzerland.\n(13)Stowers Institute for Medical Research, Kansas City, MO, USA.\n(14)NIH Intramural Sequencing Center, National Human Genome Research Institute, \nNational Institutes of Health, Bethesda, MD, USA.\n(15)Department of Molecular and Cell Biology, University of California, \nBerkeley, Berkeley, CA, USA.\n(16)Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA.\n(17)Department of Biomedical Informatics, Harvard Medical School, Boston, MA, \nUSA.\n(18)DNAnexus, Mountain View, CA, USA.\n(19)Wellcome Sanger Institute, Cambridge, UK.\n(20)Department of Genetics, University of Cambridge, Cambridge, UK.\n(21)Inscripta, Boulder, CO, USA.\n(22)Laboratory of Neurogenetics of Language and The Vertebrate Genome Lab, The \nRockefeller University, New York, NY, USA.\n(23)Howard Hughes Medical Institute, The Rockefeller University, New York, NY, \nUSA.\n(24)Department of Genetics, Washington University School of Medicine, St. Louis, \nMO, USA.\n(25)University of Tennessee Health Science Center, Memphis, TN, USA.\n(26)McDonnell Genome Institute, Washington University in St. Louis, St. Louis, \nMO, USA.\n(27)Department of Genetics, Yale University School of Medicine, New Haven, CT, \nUSA.\n(28)Comparative Genomics Analysis Unit, Cancer Genetics and Comparative Genomics \nBranch, National Human Genome Research Institute, National Institutes of Health, \nBethesda, MD, USA.\n(29)Pacific Biosciences, Menlo Park, CA, USA.\n(30)Department of Computational and Data Sciences, Indian Institute of Science, \nBangalore KA, India.\n(31)Reservoir Genomics LLC, Oakland, CA, USA.\n(32)Department of Computer Science and Engineering, University of California, \nSan Diego, La Jolla, CA, USA.\n(33)Undiagnosed Diseases Program, National Human Genome Research Institute, \nNational Institutes of Health, Bethesda, MD, USA.\n(34)Heinrich Heine University D\u00fcsseldorf, Medical Faculty, Institute for Medical \nBiometry and Bioinformatics, D\u00fcsseldorf, Germany.\n(35)Biosystems and Biomaterials Division, National Institute of Standards and \nTechnology, Gaithersburg, MD, USA.\n(36)Department of Pediatrics, Division of Genetic Medicine, University of \nWashington and Seattle Children's Hospital, Seattle, WA, USA.\n(37)Max Planck Institute of Molecular Cell Biology and Genetics, Dresden, \nGermany.\n(38)Department of Psychiatry, University of Massachusetts Medical School, \nWorcester, MA, USA.\n(39)Faculty of Biology, Lomonosov Moscow State University, Moscow, Russia.\n(40)Cancer Institute of New Jersey, New Brunswick, NJ, USA.\n(41)Department of Biomedical Engineering, Johns Hopkins University, Baltimore, \nMD, USA.\n(42)National Center for Biotechnology Information, National Library of Medicine, \nNational Institutes of Health, Bethesda, MD, USA.\n(43)Human Genome Sequencing Center, Baylor College of Medicine, Houston, TX, \nUSA.\n(44)Genome Center, MIND Institute, Department of Biochemistry and Molecular \nMedicine, University of California, Davis, CA, USA.\n(45)Institute for Systems Biology, Seattle, WA, USA.\n(46)Digital BioLogic d.o.o., Ivani\u0107-Grad, Croatia.\n(47)Chan Zuckerberg Biohub, San Francisco, CA, USA.\n(48)Department of Molecular Genetics and Microbiology, Duke University School of \nMedicine, Durham, NC, USA.\n(49)Department of Biology, Johns Hopkins University, Baltimore, MD, USA.\n(50)Department of Pathology, University of Pittsburgh, Pittsburgh, PA, USA.\n(51)Research Center of Biotechnology of the Russian Academy of Sciences, Moscow, \nRussia.\n(52)Department of Biochemistry and Molecular Biology, University of Kansas \nMedical School, Kansas City, MO, USA.\n(53)Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA.\n(54)Department of Biomolecular Engineering, University of California, Santa \nCruz, Santa Cruz, CA, USA.\n(#)Contributed equally\n\nComment in\n    Science. 2022 Apr;376(6588):34-35. doi: 10.1126/science.abo5367.\n    Nat Rev Genet. 2022 Jun;23(6):321. doi: 10.1038/s41576-022-00494-5.\n    Nature. 2022 Jun;606(7914):468-469. doi: 10.1038/d41586-022-01368-w.\n    Mov Disord. 2022 Nov;37(11):2192. doi: 10.1002/mds.29235.\n    Eur J Hum Genet. 2023 Jul;31(7):730-732. doi: 10.1038/s41431-023-01350-8.\n\nSince its initial release in 2000, the human reference genome has covered only \nthe euchromatic fraction of the genome, leaving important heterochromatic \nregions unfinished. Addressing the remaining 8% of the genome, the \nTelomere-to-Telomere (T2T) Consortium presents a complete 3.055 billion-base \npair sequence of a human genome, T2T-CHM13, that includes gapless assemblies for \nall chromosomes except Y, corrects errors in the prior references, and \nintroduces nearly 200 million base pairs of sequence containing 1956 gene \npredictions, 99 of which are predicted to be protein coding. The completed \nregions include all centromeric satellite arrays, recent segmental duplications, \nand the short arms of all five acrocentric chromosomes, unlocking these complex \nregions of the genome to variational and functional studies.\n\nDOI: 10.1126/science.abj6987\nPMCID: PMC9186530\nPMID: 35357919 [Indexed for MEDLINE]"
+ },
+ "lander2001": {
+  "doi": "10.1038/35057062",
+  "title": "Initial sequencing and analysis of the human genome",
+  "year": 2001,
+  "journal": "Nature",
+  "authors": [
+   [
+    "",
+    "International Human Genome Sequencing Consortium"
+   ],
+   [
+    "",
+    "Whitehead Institute for Biomedical Research, Center for Genome Research:"
+   ],
+   [
+    "Eric S.",
+    "Lander"
+   ],
+   [
+    "Lauren M.",
+    "Linton"
+   ],
+   [
+    "Bruce",
+    "Birren"
+   ],
+   [
+    "Chad",
+    "Nusbaum"
+   ],
+   [
+    "Michael C.",
+    "Zody"
+   ],
+   [
+    "Jennifer",
+    "Baldwin"
+   ],
+   [
+    "Keri",
+    "Devon"
+   ],
+   [
+    "Ken",
+    "Dewar"
+   ],
+   [
+    "Michael",
+    "Doyle"
+   ],
+   [
+    "William",
+    "FitzHugh"
+   ],
+   [
+    "Roel",
+    "Funke"
+   ],
+   [
+    "Diane",
+    "Gage"
+   ],
+   [
+    "Katrina",
+    "Harris"
+   ],
+   [
+    "Andrew",
+    "Heaford"
+   ],
+   [
+    "John",
+    "Howland"
+   ],
+   [
+    "Lisa",
+    "Kann"
+   ],
+   [
+    "Jessica",
+    "Lehoczky"
+   ],
+   [
+    "Rosie",
+    "LeVine"
+   ],
+   [
+    "Paul",
+    "McEwan"
+   ],
+   [
+    "Kevin",
+    "McKernan"
+   ],
+   [
+    "James",
+    "Meldrim"
+   ],
+   [
+    "Jill P.",
+    "Mesirov"
+   ],
+   [
+    "Cher",
+    "Miranda"
+   ],
+   [
+    "William",
+    "Morris"
+   ],
+   [
+    "Jerome",
+    "Naylor"
+   ],
+   [
+    "Christina",
+    "Raymond"
+   ],
+   [
+    "Mark",
+    "Rosetti"
+   ],
+   [
+    "Ralph",
+    "Santos"
+   ],
+   [
+    "Andrew",
+    "Sheridan"
+   ],
+   [
+    "Carrie",
+    "Sougnez"
+   ],
+   [
+    "Nicole",
+    "Stange-Thomann"
+   ],
+   [
+    "Nikola",
+    "Stojanovic"
+   ],
+   [
+    "Aravind",
+    "Subramanian"
+   ],
+   [
+    "Dudley",
+    "Wyman"
+   ],
+   [
+    "",
+    "The Sanger Centre:"
+   ],
+   [
+    "Jane",
+    "Rogers"
+   ],
+   [
+    "John",
+    "Sulston"
+   ],
+   [
+    "Rachael",
+    "Ainscough"
+   ],
+   [
+    "Stephan",
+    "Beck"
+   ],
+   [
+    "David",
+    "Bentley"
+   ],
+   [
+    "John",
+    "Burton"
+   ],
+   [
+    "Christopher",
+    "Clee"
+   ],
+   [
+    "Nigel",
+    "Carter"
+   ],
+   [
+    "Alan",
+    "Coulson"
+   ],
+   [
+    "Rebecca",
+    "Deadman"
+   ],
+   [
+    "Panos",
+    "Deloukas"
+   ],
+   [
+    "Andrew",
+    "Dunham"
+   ],
+   [
+    "Ian",
+    "Dunham"
+   ],
+   [
+    "Richard",
+    "Durbin"
+   ],
+   [
+    "Lisa",
+    "French"
+   ],
+   [
+    "Darren",
+    "Grafham"
+   ],
+   [
+    "Simon",
+    "Gregory"
+   ],
+   [
+    "Tim",
+    "Hubbard"
+   ],
+   [
+    "Sean",
+    "Humphray"
+   ],
+   [
+    "Adrienne",
+    "Hunt"
+   ],
+   [
+    "Matthew",
+    "Jones"
+   ],
+   [
+    "Christine",
+    "Lloyd"
+   ],
+   [
+    "Amanda",
+    "McMurray"
+   ],
+   [
+    "Lucy",
+    "Matthews"
+   ],
+   [
+    "Simon",
+    "Mercer"
+   ],
+   [
+    "Sarah",
+    "Milne"
+   ],
+   [
+    "James C.",
+    "Mullikin"
+   ],
+   [
+    "Andrew",
+    "Mungall"
+   ],
+   [
+    "Robert",
+    "Plumb"
+   ],
+   [
+    "Mark",
+    "Ross"
+   ],
+   [
+    "Ratna",
+    "Shownkeen"
+   ],
+   [
+    "Sarah",
+    "Sims"
+   ],
+   [
+    "",
+    "Washington University Genome Sequencing Center"
+   ],
+   [
+    "Robert H.",
+    "Waterston"
+   ],
+   [
+    "Richard K.",
+    "Wilson"
+   ],
+   [
+    "LaDeana W.",
+    "Hillier"
+   ],
+   [
+    "John D.",
+    "McPherson"
+   ],
+   [
+    "Marco A.",
+    "Marra"
+   ],
+   [
+    "Elaine R.",
+    "Mardis"
+   ],
+   [
+    "Lucinda A.",
+    "Fulton"
+   ],
+   [
+    "Asif T.",
+    "Chinwalla"
+   ],
+   [
+    "Kymberlie H.",
+    "Pepin"
+   ],
+   [
+    "Warren R.",
+    "Gish"
+   ],
+   [
+    "Stephanie L.",
+    "Chissoe"
+   ],
+   [
+    "Michael C.",
+    "Wendl"
+   ],
+   [
+    "Kim D.",
+    "Delehaunty"
+   ],
+   [
+    "Tracie L.",
+    "Miner"
+   ],
+   [
+    "Andrew",
+    "Delehaunty"
+   ],
+   [
+    "Jason B.",
+    "Kramer"
+   ],
+   [
+    "Lisa L.",
+    "Cook"
+   ],
+   [
+    "Robert S.",
+    "Fulton"
+   ],
+   [
+    "Douglas L.",
+    "Johnson"
+   ],
+   [
+    "Patrick J.",
+    "Minx"
+   ],
+   [
+    "Sandra W.",
+    "Clifton"
+   ],
+   [
+    "",
+    "US DOE Joint Genome Institute:"
+   ],
+   [
+    "Trevor",
+    "Hawkins"
+   ],
+   [
+    "Elbert",
+    "Branscomb"
+   ],
+   [
+    "Paul",
+    "Predki"
+   ],
+   [
+    "Paul",
+    "Richardson"
+   ],
+   [
+    "Sarah",
+    "Wenning"
+   ],
+   [
+    "Tom",
+    "Slezak"
+   ],
+   [
+    "Norman",
+    "Doggett"
+   ],
+   [
+    "Jan-Fang",
+    "Cheng"
+   ],
+   [
+    "Anne",
+    "Olsen"
+   ],
+   [
+    "Susan",
+    "Lucas"
+   ],
+   [
+    "Christopher",
+    "Elkin"
+   ],
+   [
+    "Edward",
+    "Uberbacher"
+   ],
+   [
+    "Marvin",
+    "Frazier"
+   ],
+   [
+    "",
+    "Baylor College of Medicine Human Genome Sequencing Center:"
+   ],
+   [
+    "Richard A.",
+    "Gibbs"
+   ],
+   [
+    "Donna M.",
+    "Muzny"
+   ],
+   [
+    "Steven E.",
+    "Scherer"
+   ],
+   [
+    "John B.",
+    "Bouck"
+   ],
+   [
+    "Erica J.",
+    "Sodergren"
+   ],
+   [
+    "Kim C.",
+    "Worley"
+   ],
+   [
+    "Catherine M.",
+    "Rives"
+   ],
+   [
+    "James H.",
+    "Gorrell"
+   ],
+   [
+    "Michael L.",
+    "Metzker"
+   ],
+   [
+    "Susan L.",
+    "Naylor"
+   ],
+   [
+    "Raju S.",
+    "Kucherlapati"
+   ],
+   [
+    "David L.",
+    "Nelson"
+   ],
+   [
+    "George M.",
+    "Weinstock"
+   ],
+   [
+    "",
+    "RIKEN Genomic Sciences Center:"
+   ],
+   [
+    "Yoshiyuki",
+    "Sakaki"
+   ],
+   [
+    "Asao",
+    "Fujiyama"
+   ],
+   [
+    "Masahira",
+    "Hattori"
+   ],
+   [
+    "Tetsushi",
+    "Yada"
+   ],
+   [
+    "Atsushi",
+    "Toyoda"
+   ],
+   [
+    "Takehiko",
+    "Itoh"
+   ],
+   [
+    "Chiharu",
+    "Kawagoe"
+   ],
+   [
+    "Hidemi",
+    "Watanabe"
+   ],
+   [
+    "Yasushi",
+    "Totoki"
+   ],
+   [
+    "Todd",
+    "Taylor"
+   ],
+   [
+    "",
+    "Genoscope and CNRS UMR-8030:"
+   ],
+   [
+    "Jean",
+    "Weissenbach"
+   ],
+   [
+    "Roland",
+    "Heilig"
+   ],
+   [
+    "William",
+    "Saurin"
+   ],
+   [
+    "Francois",
+    "Artiguenave"
+   ],
+   [
+    "Philippe",
+    "Brottier"
+   ],
+   [
+    "Thomas",
+    "Bruls"
+   ],
+   [
+    "Eric",
+    "Pelletier"
+   ],
+   [
+    "Catherine",
+    "Robert"
+   ],
+   [
+    "Patrick",
+    "Wincker"
+   ],
+   [
+    "",
+    "Department of Genome Analysis, Institute of Molecular Biotechnology:"
+   ],
+   [
+    "Andr\u00e9",
+    "Rosenthal"
+   ],
+   [
+    "Matthias",
+    "Platzer"
+   ],
+   [
+    "Gerald",
+    "Nyakatura"
+   ],
+   [
+    "Stefan",
+    "Taudien"
+   ],
+   [
+    "Andreas",
+    "Rump"
+   ],
+   [
+    "",
+    "GTC Sequencing Center:"
+   ],
+   [
+    "Douglas R.",
+    "Smith"
+   ],
+   [
+    "Lynn",
+    "Doucette-Stamm"
+   ],
+   [
+    "Marc",
+    "Rubenfield"
+   ],
+   [
+    "Keith",
+    "Weinstock"
+   ],
+   [
+    "Hong Mei",
+    "Lee"
+   ],
+   [
+    "JoAnn",
+    "Dubois"
+   ],
+   [
+    "",
+    "Beijing Genomics Institute/Human Genome Center:"
+   ],
+   [
+    "Huanming",
+    "Yang"
+   ],
+   [
+    "Jun",
+    "Yu"
+   ],
+   [
+    "Jian",
+    "Wang"
+   ],
+   [
+    "Guyang",
+    "Huang"
+   ],
+   [
+    "Jun",
+    "Gu"
+   ],
+   [
+    "",
+    "Multimegabase Sequencing Center, The Institute for Systems Biology:"
+   ],
+   [
+    "Leroy",
+    "Hood"
+   ],
+   [
+    "Lee",
+    "Rowen"
+   ],
+   [
+    "Anup",
+    "Madan"
+   ],
+   [
+    "Shizen",
+    "Qin"
+   ],
+   [
+    "",
+    "Stanford Genome Technology Center:"
+   ],
+   [
+    "Ronald W.",
+    "Davis"
+   ],
+   [
+    "Nancy A.",
+    "Federspiel"
+   ],
+   [
+    "A. Pia",
+    "Abola"
+   ],
+   [
+    "Michael J.",
+    "Proctor"
+   ],
+   [
+    "",
+    "University of Oklahoma's Advanced Center for Genome Technology:"
+   ],
+   [
+    "Bruce A.",
+    "Roe"
+   ],
+   [
+    "Feng",
+    "Chen"
+   ],
+   [
+    "Huaqin",
+    "Pan"
+   ],
+   [
+    "",
+    "Max Planck Institute for Molecular Genetics:"
+   ],
+   [
+    "Juliane",
+    "Ramser"
+   ],
+   [
+    "Hans",
+    "Lehrach"
+   ],
+   [
+    "Richard",
+    "Reinhardt"
+   ],
+   [
+    "",
+    "Cold Spring Harbor Laboratory, Lita Annenberg Hazen Genome Center:"
+   ],
+   [
+    "W. Richard",
+    "McCombie"
+   ],
+   [
+    "Melissa",
+    "de la Bastide"
+   ],
+   [
+    "Neilay",
+    "Dedhia"
+   ],
+   [
+    "",
+    "GBF\u2014German Research Centre for Biotechnology:"
+   ],
+   [
+    "Helmut",
+    "Bl\u00f6cker"
+   ],
+   [
+    "Klaus",
+    "Hornischer"
+   ],
+   [
+    "Gabriele",
+    "Nordsiek"
+   ],
+   [
+    "",
+    "*Genome Analysis Group (listed in alphabetical order, also includes individuals listed under other headings):"
+   ],
+   [
+    "Richa",
+    "Agarwala"
+   ],
+   [
+    "L.",
+    "Aravind"
+   ],
+   [
+    "Jeffrey A.",
+    "Bailey"
+   ],
+   [
+    "Alex",
+    "Bateman"
+   ],
+   [
+    "Serafim",
+    "Batzoglou"
+   ],
+   [
+    "Ewan",
+    "Birney"
+   ],
+   [
+    "Peer",
+    "Bork"
+   ],
+   [
+    "Daniel G.",
+    "Brown"
+   ],
+   [
+    "Christopher B.",
+    "Burge"
+   ],
+   [
+    "Lorenzo",
+    "Cerutti"
+   ],
+   [
+    "Hsiu-Chuan",
+    "Chen"
+   ],
+   [
+    "Deanna",
+    "Church"
+   ],
+   [
+    "Michele",
+    "Clamp"
+   ],
+   [
+    "Richard R.",
+    "Copley"
+   ],
+   [
+    "Tobias",
+    "Doerks"
+   ],
+   [
+    "Sean R.",
+    "Eddy"
+   ],
+   [
+    "Evan E.",
+    "Eichler"
+   ],
+   [
+    "Terrence S.",
+    "Furey"
+   ],
+   [
+    "James",
+    "Galagan"
+   ],
+   [
+    "James G. R.",
+    "Gilbert"
+   ],
+   [
+    "Cyrus",
+    "Harmon"
+   ],
+   [
+    "Yoshihide",
+    "Hayashizaki"
+   ],
+   [
+    "David",
+    "Haussler"
+   ],
+   [
+    "Henning",
+    "Hermjakob"
+   ],
+   [
+    "Karsten",
+    "Hokamp"
+   ],
+   [
+    "Wonhee",
+    "Jang"
+   ],
+   [
+    "L. Steven",
+    "Johnson"
+   ],
+   [
+    "Thomas A.",
+    "Jones"
+   ],
+   [
+    "Simon",
+    "Kasif"
+   ],
+   [
+    "Arek",
+    "Kaspryzk"
+   ],
+   [
+    "Scot",
+    "Kennedy"
+   ],
+   [
+    "W. James",
+    "Kent"
+   ],
+   [
+    "Paul",
+    "Kitts"
+   ],
+   [
+    "Eugene V.",
+    "Koonin"
+   ],
+   [
+    "Ian",
+    "Korf"
+   ],
+   [
+    "David",
+    "Kulp"
+   ],
+   [
+    "Doron",
+    "Lancet"
+   ],
+   [
+    "Todd M.",
+    "Lowe"
+   ],
+   [
+    "Aoife",
+    "McLysaght"
+   ],
+   [
+    "Tarjei",
+    "Mikkelsen"
+   ],
+   [
+    "John V.",
+    "Moran"
+   ],
+   [
+    "Nicola",
+    "Mulder"
+   ],
+   [
+    "Victor J.",
+    "Pollara"
+   ],
+   [
+    "Chris P.",
+    "Ponting"
+   ],
+   [
+    "Greg",
+    "Schuler"
+   ],
+   [
+    "J\u00f6rg",
+    "Schultz"
+   ],
+   [
+    "Guy",
+    "Slater"
+   ],
+   [
+    "Arian F. A.",
+    "Smit"
+   ],
+   [
+    "Elia",
+    "Stupka"
+   ],
+   [
+    "Joseph",
+    "Szustakowki"
+   ],
+   [
+    "Danielle",
+    "Thierry-Mieg"
+   ],
+   [
+    "Jean",
+    "Thierry-Mieg"
+   ],
+   [
+    "Lukas",
+    "Wagner"
+   ],
+   [
+    "John",
+    "Wallis"
+   ],
+   [
+    "Raymond",
+    "Wheeler"
+   ],
+   [
+    "Alan",
+    "Williams"
+   ],
+   [
+    "Yuri I.",
+    "Wolf"
+   ],
+   [
+    "Kenneth H.",
+    "Wolfe"
+   ],
+   [
+    "Shiaw-Pyng",
+    "Yang"
+   ],
+   [
+    "Ru-Fang",
+    "Yeh"
+   ],
+   [
+    "",
+    "Scientific management: National Human Genome Research Institute, US National Institutes of Health:"
+   ],
+   [
+    "Francis",
+    "Collins"
+   ],
+   [
+    "Mark S.",
+    "Guyer"
+   ],
+   [
+    "Jane",
+    "Peterson"
+   ],
+   [
+    "Adam",
+    "Felsenfeld"
+   ],
+   [
+    "Kris A.",
+    "Wetterstrand"
+   ],
+   [
+    "",
+    "Stanford Human Genome Center:"
+   ],
+   [
+    "Richard M.",
+    "Myers"
+   ],
+   [
+    "Jeremy",
+    "Schmutz"
+   ],
+   [
+    "Mark",
+    "Dickson"
+   ],
+   [
+    "Jane",
+    "Grimwood"
+   ],
+   [
+    "David R.",
+    "Cox"
+   ],
+   [
+    "",
+    "University of Washington Genome Center:"
+   ],
+   [
+    "Maynard V.",
+    "Olson"
+   ],
+   [
+    "Rajinder",
+    "Kaul"
+   ],
+   [
+    "Christopher",
+    "Raymond"
+   ],
+   [
+    "",
+    "Department of Molecular Biology, Keio University School of Medicine:"
+   ],
+   [
+    "Nobuyoshi",
+    "Shimizu"
+   ],
+   [
+    "Kazuhiko",
+    "Kawasaki"
+   ],
+   [
+    "Shinsei",
+    "Minoshima"
+   ],
+   [
+    "",
+    "University of Texas Southwestern Medical Center at Dallas:"
+   ],
+   [
+    "Glen A.",
+    "Evans"
+   ],
+   [
+    "Maria",
+    "Athanasiou"
+   ],
+   [
+    "Roger",
+    "Schultz"
+   ],
+   [
+    "",
+    "Office of Science, US Department of Energy:"
+   ],
+   [
+    "Aristides",
+    "Patrinos"
+   ],
+   [
+    "",
+    "The Wellcome Trust:"
+   ],
+   [
+    "Michael J.",
+    "Morgan"
+   ]
+  ],
+  "volume": "409",
+  "issue": "6822",
+  "page": "860-921",
+  "pmid": "11237011",
+  "abstract": "1. Nature. 2001 Feb 15;409(6822):860-921. doi: 10.1038/35057062.\n\nInitial sequencing and analysis of the human genome.\n\nLander ES(1), Linton LM, Birren B, Nusbaum C, Zody MC, Baldwin J, Devon K, Dewar \nK, Doyle M, FitzHugh W, Funke R, Gage D, Harris K, Heaford A, Howland J, Kann L, \nLehoczky J, LeVine R, McEwan P, McKernan K, Meldrim J, Mesirov JP, Miranda C, \nMorris W, Naylor J, Raymond C, Rosetti M, Santos R, Sheridan A, Sougnez C, \nStange-Thomann Y, Stojanovic N, Subramanian A, Wyman D, Rogers J, Sulston J, \nAinscough R, Beck S, Bentley D, Burton J, Clee C, Carter N, Coulson A, Deadman \nR, Deloukas P, Dunham A, Dunham I, Durbin R, French L, Grafham D, Gregory S, \nHubbard T, Humphray S, Hunt A, Jones M, Lloyd C, McMurray A, Matthews L, Mercer \nS, Milne S, Mullikin JC, Mungall A, Plumb R, Ross M, Shownkeen R, Sims S, \nWaterston RH, Wilson RK, Hillier LW, McPherson JD, Marra MA, Mardis ER, Fulton \nLA, Chinwalla AT, Pepin KH, Gish WR, Chissoe SL, Wendl MC, Delehaunty KD, Miner \nTL, Delehaunty A, Kramer JB, Cook LL, Fulton RS, Johnson DL, Minx PJ, Clifton \nSW, Hawkins T, Branscomb E, Predki P, Richardson P, Wenning S, Slezak T, Doggett \nN, Cheng JF, Olsen A, Lucas S, Elkin C, Uberbacher E, Frazier M, Gibbs RA, Muzny \nDM, Scherer SE, Bouck JB, Sodergren EJ, Worley KC, Rives CM, Gorrell JH, Metzker \nML, Naylor SL, Kucherlapati RS, Nelson DL, Weinstock GM, Sakaki Y, Fujiyama A, \nHattori M, Yada T, Toyoda A, Itoh T, Kawagoe C, Watanabe H, Totoki Y, Taylor T, \nWeissenbach J, Heilig R, Saurin W, Artiguenave F, Brottier P, Bruls T, Pelletier \nE, Robert C, Wincker P, Smith DR, Doucette-Stamm L, Rubenfield M, Weinstock K, \nLee HM, Dubois J, Rosenthal A, Platzer M, Nyakatura G, Taudien S, Rump A, Yang \nH, Yu J, Wang J, Huang G, Gu J, Hood L, Rowen L, Madan A, Qin S, Davis RW, \nFederspiel NA, Abola AP, Proctor MJ, Myers RM, Schmutz J, Dickson M, Grimwood J, \nCox DR, Olson MV, Kaul R, Raymond C, Shimizu N, Kawasaki K, Minoshima S, Evans \nGA, Athanasiou M, Schultz R, Roe BA, Chen F, Pan H, Ramser J, Lehrach H, \nReinhardt R, McCombie WR, de la Bastide M, Dedhia N, Bl\u00f6cker H, Hornischer K, \nNordsiek G, Agarwala R, Aravind L, Bailey JA, Bateman A, Batzoglou S, Birney E, \nBork P, Brown DG, Burge CB, Cerutti L, Chen HC, Church D, Clamp M, Copley RR, \nDoerks T, Eddy SR, Eichler EE, Furey TS, Galagan J, Gilbert JG, Harmon C, \nHayashizaki Y, Haussler D, Hermjakob H, Hokamp K, Jang W, Johnson LS, Jones TA, \nKasif S, Kaspryzk A, Kennedy S, Kent WJ, Kitts P, Koonin EV, Korf I, Kulp D, \nLancet D, Lowe TM, McLysaght A, Mikkelsen T, Moran JV, Mulder N, Pollara VJ, \nPonting CP, Schuler G, Schultz J, Slater G, Smit AF, Stupka E, Szustakowki J, \nThierry-Mieg D, Thierry-Mieg J, Wagner L, Wallis J, Wheeler R, Williams A, Wolf \nYI, Wolfe KH, Yang SP, Yeh RF, Collins F, Guyer MS, Peterson J, Felsenfeld A, \nWetterstrand KA, Patrinos A, Morgan MJ, de Jong P, Catanese JJ, Osoegawa K, \nShizuya H, Choi S, Chen YJ, Szustakowki J; International Human Genome Sequencing \nConsortium.\n\nAuthor information:\n(1)Whitehead Institute for Biomedical Research, Center for Genome Research, \nCambridge, MA 02142, USA. lander@genome.wi.mit.edu\n\nErratum in\n    Nature 2001 Aug 2;412(6846):565.\n    Nature 2001 Jun 7;411(6838):720. Szustakowki, J [corrected to Szustakowski, \nJ].\n\nComment in\n    Nature. 2001 Feb 15;409(6822):814-6. doi: 10.1038/35057267.\n    Nature. 2001 Feb 15;409(6822):818-20. doi: 10.1038/35057274.\n    Nature. 2001 Feb 15;409(6822):820-1. doi: 10.1038/35057277.\n    Nature. 2001 Feb 15;409(6822):822-3. doi: 10.1038/35057281.\n    Nature. 2001 Oct 18;413(6857):660. doi: 10.1038/35099707.\n\nThe human genome holds an extraordinary trove of information about human \ndevelopment, physiology, medicine and evolution. Here we report the results of \nan international collaboration to produce and make freely available a draft \nsequence of the human genome. We also present an initial analysis of the data, \ndescribing some of the insights that can be gleaned from the sequence.\n\nDOI: 10.1038/35057062\nPMID: 11237011 [Indexed for MEDLINE]"
+ },
+ "rands2014": {
+  "doi": "10.1371/journal.pgen.1004525",
+  "title": "8.2% of the Human Genome Is Constrained: Variation in Rates of Turnover across Functional Element Classes in the Human Lineage",
+  "year": 2014,
+  "journal": "PLoS Genetics",
+  "authors": [
+   [
+    "Chris M.",
+    "Rands"
+   ],
+   [
+    "Stephen",
+    "Meader"
+   ],
+   [
+    "Chris P.",
+    "Ponting"
+   ],
+   [
+    "Gerton",
+    "Lunter"
+   ]
+  ],
+  "volume": "10",
+  "issue": "7",
+  "page": "e1004525",
+  "pmid": "25057982",
+  "abstract": "1. PLoS Genet. 2014 Jul 24;10(7):e1004525. doi: 10.1371/journal.pgen.1004525. \neCollection 2014 Jul.\n\n8.2% of the Human genome is constrained: variation in rates of turnover across \nfunctional element classes in the human lineage.\n\nRands CM(1), Meader S(1), Ponting CP(1), Lunter G(2).\n\nAuthor information:\n(1)MRC Functional Genomics Unit, Department of Physiology, Anatomy, and \nGenetics, University of Oxford, Oxford, United Kingdom.\n(2)Wellcome Trust Centre for Human Genetics, University of Oxford, Oxford, \nUnited Kingdom.\n\nTen years on from the finishing of the human reference genome sequence, it \nremains unclear what fraction of the human genome confers function, where this \nsequence resides, and how much is shared with other mammalian species. When \naddressing these questions, functional sequence has often been equated with \npan-mammalian conserved sequence. However, functional elements that are \nshort-lived, including those contributing to species-specific biology, will not \nleave a footprint of long-lasting negative selection. Here, we address these \nissues by identifying and characterising sequence that has been constrained with \nrespect to insertions and deletions for pairs of eutherian genomes over a range \nof divergences. Within noncoding sequence, we find increasing amounts of \nmutually constrained sequence as species pairs become more closely related, \nindicating that noncoding constrained sequence turns over rapidly. We estimate \nthat half of present-day noncoding constrained sequence has been gained or lost \nin approximately the last 130 million years (half-life in units of divergence \ntime, d1/2\u200a=\u200a0.25-0.31). While enriched with ENCODE biochemical annotations, \nmuch of the short-lived constrained sequences we identify are not detected by \nmodels optimized for wider pan-mammalian conservation. Constrained DNase 1 \nhypersensitivity sites, promoters and untranslated regions have been more \nevolutionarily stable than long noncoding RNA loci which have turned over \nespecially rapidly. By contrast, protein coding sequence has been highly stable, \nwith an estimated half-life of over a billion years (d1/2\u200a=\u200a2.1-5.0). From \nextrapolations we estimate that 8.2% (7.1-9.2%) of the human genome is presently \nsubject to negative selection and thus is likely to be functional, while only \n2.2% has maintained constraint in both human and mouse since these species \ndiverged. These results reveal that the evolutionary history of the human genome \nhas been highly dynamic, particularly for its noncoding yet biologically \nfunctional fraction.\n\nDOI: 10.1371/journal.pgen.1004525\nPMCID: PMC4109858\nPMID: 25057982 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors have declared that no competing \ninterests exist."
+ },
+ "azevedo2009": {
+  "doi": "10.1002/cne.21974",
+  "title": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled\u2010up primate brain",
+  "year": 2009,
+  "journal": "Journal of Comparative Neurology",
+  "authors": [
+   [
+    "Frederico A.C.",
+    "Azevedo"
+   ],
+   [
+    "Ludmila R.B.",
+    "Carvalho"
+   ],
+   [
+    "Lea T.",
+    "Grinberg"
+   ],
+   [
+    "Jos\u00e9 Marcelo",
+    "Farfel"
+   ],
+   [
+    "Renata E.L.",
+    "Ferretti"
+   ],
+   [
+    "Renata E.P.",
+    "Leite"
+   ],
+   [
+    "Wilson Jacob",
+    "Filho"
+   ],
+   [
+    "Roberto",
+    "Lent"
+   ],
+   [
+    "Suzana",
+    "Herculano\u2010Houzel"
+   ]
+  ],
+  "volume": "513",
+  "issue": "5",
+  "page": "532-541",
+  "pmid": "19226510",
+  "abstract": "1. J Comp Neurol. 2009 Apr 10;513(5):532-41. doi: 10.1002/cne.21974.\n\nEqual numbers of neuronal and nonneuronal cells make the human brain an \nisometrically scaled-up primate brain.\n\nAzevedo FA(1), Carvalho LR, Grinberg LT, Farfel JM, Ferretti RE, Leite RE, Jacob \nFilho W, Lent R, Herculano-Houzel S.\n\nAuthor information:\n(1)Instituto de Ci\u00eancias Biom\u00e9dicas, Universidade Federal do Rio de Janeiro, \nCidade Universit\u00e1ria, Rio de Janeiro, Brazil.\n\nThe human brain is often considered to be the most cognitively capable among \nmammalian brains and to be much larger than expected for a mammal of our body \nsize. Although the number of neurons is generally assumed to be a determinant of \ncomputational power, and despite the widespread quotes that the human brain \ncontains 100 billion neurons and ten times more glial cells, the absolute number \nof neurons and glial cells in the human brain remains unknown. Here we determine \nthese numbers by using the isotropic fractionator and compare them with the \nexpected values for a human-sized primate. We find that the adult male human \nbrain contains on average 86.1 +/- 8.1 billion NeuN-positive cells (\"neurons\") \nand 84.6 +/- 9.8 billion NeuN-negative (\"nonneuronal\") cells. With only 19% of \nall neurons located in the cerebral cortex, greater cortical size (representing \n82% of total brain mass) in humans compared with other primates does not reflect \nan increased relative number of cortical neurons. The ratios between glial cells \nand neurons in the human brain structures are similar to those found in other \nprimates, and their numbers of cells match those expected for a primate of human \nproportions. These findings challenge the common view that humans stand out from \nother primates in their brain composition and indicate that, with regard to \nnumbers of neuronal and nonneuronal cells, the human brain is an isometrically \nscaled-up primate brain.\n\n(c) 2009 Wiley-Liss, Inc.\n\nDOI: 10.1002/cne.21974\nPMID: 19226510 [Indexed for MEDLINE]"
+ },
+ "pakkenberg2003": {
+  "doi": "10.1016/s0531-5565(02)00151-1",
+  "title": "Aging and the human neocortex",
+  "year": 2003,
+  "journal": "Experimental Gerontology",
+  "authors": [
+   [
+    "B",
+    "Pakkenberg"
+   ]
+  ],
+  "volume": "38",
+  "issue": "1-2",
+  "page": "95-99",
+  "pmid": "12543266",
+  "abstract": "1. Exp Gerontol. 2003 Jan-Feb;38(1-2):95-9. doi: 10.1016/s0531-5565(02)00151-1.\n\nAging and the human neocortex.\n\nPakkenberg B(1), Pelvig D, Marner L, Bundgaard MJ, Gundersen HJ, Nyengaard JR, \nRegeur L.\n\nAuthor information:\n(1)Research Laboratory for Stereology and Neuroscience, Bispebjerg Hospital, \nBispebjerg Bakke, Copenhagen NV 2400, Denmark. forkslab@bbh.hosp.dk\n\nNeurostereology has been applied to quantitative anatomical study of the human \nbrain. Such studies have included the total neocortical number of neurons and \nglial cells, the estimated size distribution of neocortical neurons, the total \nmyelinated fiber length in the brain white matter, the total number of synapses \nin the neocortex, and the effect of normal aging on these structural elements. \nThe difference in total number of neurons was found to be less than 10% over the \nage range from 20 to 90 years, while the glial cell number in six elderly \nindividuals, mean age 89.2 years, showed an average number of 36 billion glial \ncells, which was not statistically significantly different from the 39 billion \nglial cells in the neocortex of six young individuals with a mean age of 26.2 \nyears. The total myelinated fiber length varied from 150,000 to 180,000 km in \nyoung individuals and showed a large reduction as a function of age. The total \nnumber of synapses in the human neocortex is approximately 0.15 x 10(15) (0.15 \nquadrillion). Although the effect of aging is seen in all estimated structural \nelements, the effect of sex is actually higher. The functional relevance of \nthese differences in neuron numbers in both age and gender is not known.\n\nDOI: 10.1016/s0531-5565(02)00151-1\nPMID: 12543266 [Indexed for MEDLINE]"
+ },
+ "bartol2015": {
+  "doi": "10.7554/elife.10778",
+  "title": "Nanoconnectomic upper bound on the variability of synaptic plasticity",
+  "year": 2015,
+  "journal": "eLife",
+  "authors": [
+   [
+    "Thomas M",
+    "Bartol"
+   ],
+   [
+    "Cailey",
+    "Bromer"
+   ],
+   [
+    "Justin",
+    "Kinney"
+   ],
+   [
+    "Michael A",
+    "Chirillo"
+   ],
+   [
+    "Jennifer N",
+    "Bourne"
+   ],
+   [
+    "Kristen M",
+    "Harris"
+   ],
+   [
+    "Terrence J",
+    "Sejnowski"
+   ]
+  ],
+  "volume": "4",
+  "issue": null,
+  "page": "e10778",
+  "pmid": "26618907",
+  "abstract": "1. Elife. 2015 Nov 30;4:e10778. doi: 10.7554/eLife.10778.\n\nNanoconnectomic upper bound on the variability of synaptic plasticity.\n\nBartol TM(1), Bromer C(1), Kinney J(1)(2), Chirillo MA(3), Bourne JN(3), Harris \nKM(3), Sejnowski TJ(1)(4).\n\nAuthor information:\n(1)Howard Hughes Medical Institute, Salk Institute for Biological Studies, La \nJolla, United States.\n(2)McGovern Institute for Brain Research, Massachusetts Institute of Technology, \nCambridge, United States.\n(3)Center for Learning and Memory, Department of Neuroscience, The University of \nTexas at Austin, Austin, United States.\n(4)Division of Biological Sciences, University of California, San Diego, San \nDiego, United States.\n\nInformation in a computer is quantified by the number of bits that can be stored \nand recovered. An important question about the brain is how much information can \nbe stored at a synapse through synaptic plasticity, which depends on the history \nof probabilistic synaptic activity. The strong correlation between size and \nefficacy of a synapse allowed us to estimate the variability of synaptic \nplasticity. In an EM reconstruction of hippocampal neuropil we found single \naxons making two or more synaptic contacts onto the same dendrites, having \nshared histories of presynaptic and postsynaptic activity. The spine heads and \nneck diameters, but not neck lengths, of these pairs were nearly identical in \nsize. We found that there is a minimum of 26 distinguishable synaptic strengths, \ncorresponding to storing 4.7 bits of information at each synapse. Because of \nstochastic variability of synaptic activation the observed precision requires \naveraging activity over several minutes.\n\nDOI: 10.7554/eLife.10778\nPMCID: PMC4737657\nPMID: 26618907 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors declare that no competing interests \nexist."
+ },
+ "balasubramanian2021": {
+  "doi": "10.1073/pnas.2107022118",
+  "title": "Brain power",
+  "year": 2021,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Vijay",
+    "Balasubramanian"
+   ]
+  ],
+  "volume": "118",
+  "issue": "32",
+  "page": "e2107022118",
+  "pmid": "34341108",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2021 Aug 10;118(32):e2107022118. doi: \n10.1073/pnas.2107022118.\n\nBrain power.\n\nBalasubramanian V(1)(2).\n\nAuthor information:\n(1)Computational Neuroscience Initiative, Richards Laboratories, University of \nPennsylvania, Philadelphia, PA 19104; vijay@physics.upenn.edu.\n(2)Department of Physics, David Rittenhouse Laboratories, University of \nPennsylvania, Philadelphia, PA 19104.\n\nComment on\n    Proc Natl Acad Sci U S A. 2021 May 4;118(18):e2008173118. doi: \n10.1073/pnas.2008173118.\n\nDOI: 10.1073/pnas.2107022118\nPMCID: PMC8364152\nPMID: 34341108 [Indexed for MEDLINE]\n\nConflict of interest statement: The author declares no competing interest."
+ },
+ "raichle2002": {
+  "doi": "10.1073/pnas.172399499",
+  "title": "Appraising the brain's energy budget",
+  "year": 2002,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Marcus E.",
+    "Raichle"
+   ],
+   [
+    "Debra A.",
+    "Gusnard"
+   ]
+  ],
+  "volume": "99",
+  "issue": "16",
+  "page": "10237-10239",
+  "pmid": "12149485",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2002 Aug 6;99(16):10237-9. doi: \n10.1073/pnas.172399499. Epub 2002 Jul 29.\n\nAppraising the brain's energy budget.\n\nRaichle ME(1), Gusnard DA.\n\nAuthor information:\n(1)Mallinckrodt Institute of Radiology, Washington University School of \nMedicine, St. Louis, MO 63110, USA. marc@npg.wustl.edu\n\nComment on\n    Proc Natl Acad Sci U S A. 2002 Aug 6;99(16):10765-70. doi: \n10.1073/pnas.132272199.\n    Proc Natl Acad Sci U S A. 2002 Aug 6;99(16):10771-6. doi: \n10.1073/pnas.132272299.\n\nDOI: 10.1073/pnas.172399499\nPMCID: PMC124895\nPMID: 12149485 [Indexed for MEDLINE]"
+ },
+ "fonseca2012": {
+  "doi": "10.1073/pnas.1206390109",
+  "title": "Metabolic constraint imposes tradeoff between body size and number of brain neurons in human evolution",
+  "year": 2012,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Karina",
+    "Fonseca-Azevedo"
+   ],
+   [
+    "Suzana",
+    "Herculano-Houzel"
+   ]
+  ],
+  "volume": "109",
+  "issue": "45",
+  "page": "18571-18576",
+  "pmid": "23090991",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2012 Nov 6;109(45):18571-6. doi: \n10.1073/pnas.1206390109. Epub 2012 Oct 22.\n\nMetabolic constraint imposes tradeoff between body size and number of brain \nneurons in human evolution.\n\nFonseca-Azevedo K(1), Herculano-Houzel S.\n\nAuthor information:\n(1)Instituto de Ci\u00eancias Biom\u00e9dicas, Universidade Federal do Rio de Janeiro, \n21941-590, Rio de Janeiro, Brazil.\n\nDespite a general trend for larger mammals to have larger brains, humans are the \nprimates with the largest brain and number of neurons, but not the largest body \nmass. Why are great apes, the largest primates, not also those endowed with the \nlargest brains? Recently, we showed that the energetic cost of the brain is a \nlinear function of its numbers of neurons. Here we show that metabolic \nlimitations that result from the number of hours available for feeding and the \nlow caloric yield of raw foods impose a tradeoff between body size and number of \nbrain neurons, which explains the small brain size of great apes compared with \ntheir large body size. This limitation was probably overcome in Homo erectus \nwith the shift to a cooked diet. Absent the requirement to spend most available \nhours of the day feeding, the combination of newly freed time and a large number \nof brain neurons affordable on a cooked diet may thus have been a major positive \ndriving force to the rapid increased in brain size in human evolution.\n\nDOI: 10.1073/pnas.1206390109\nPMCID: PMC3494886\nPMID: 23090991 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors declare no conflict of interest."
+ },
+ "herculano2012": {
+  "doi": "10.1073/pnas.1201895109",
+  "title": "The remarkable, yet not extraordinary, human brain as a scaled-up primate brain and its associated cost",
+  "year": 2012,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Suzana",
+    "Herculano-Houzel"
+   ]
+  ],
+  "volume": "109",
+  "issue": "supplement_1",
+  "page": "10661-10668",
+  "pmid": "22723358",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2012 Jun 26;109 Suppl 1(Suppl 1):10661-8. doi: \n10.1073/pnas.1201895109. Epub 2012 Jun 20.\n\nThe remarkable, yet not extraordinary, human brain as a scaled-up primate brain \nand its associated cost.\n\nHerculano-Houzel S(1).\n\nAuthor information:\n(1)Instituto de Ci\u00eancias Biom\u00e9dicas, Universidade Federal do Rio de Janeiro, \n21941-902, Rio de Janeiro, Brazil. suzanahh@gmail.com\n\nNeuroscientists have become used to a number of \"facts\" about the human brain: \nIt has 100 billion neurons and 10- to 50-fold more glial cells; it is the \nlargest-than-expected for its body among primates and mammals in general, and \ntherefore the most cognitively able; it consumes an outstanding 20% of the total \nbody energy budget despite representing only 2% of body mass because of an \nincreased metabolic need of its neurons; and it is endowed with an overdeveloped \ncerebral cortex, the largest compared with brain size. These facts led to the \nwidespread notion that the human brain is literally extraordinary: an outlier \namong mammalian brains, defying evolutionary rules that apply to other species, \nwith a uniqueness seemingly necessary to justify the superior cognitive \nabilities of humans over mammals with even larger brains. These facts, with deep \nimplications for neurophysiology and evolutionary biology, are not grounded on \nsolid evidence or sound assumptions, however. Our recent development of a method \nthat allows rapid and reliable quantification of the numbers of cells that \ncompose the whole brain has provided a means to verify these facts. Here, I \nreview this recent evidence and argue that, with 86 billion neurons and just as \nmany nonneuronal cells, the human brain is a scaled-up primate brain in its \ncellular composition and metabolic cost, with a relatively enlarged cerebral \ncortex that does not have a relatively larger number of brain neurons yet is \nremarkable in its cognitive abilities and metabolism simply because of its \nextremely large number of neurons.\n\nDOI: 10.1073/pnas.1201895109\nPMCID: PMC3386878\nPMID: 22723358 [Indexed for MEDLINE]\n\nConflict of interest statement: The author declares no conflict of interest."
+ },
+ "boyd2011": {
+  "doi": "10.1073/pnas.1100290108",
+  "title": "The cultural niche: Why social learning is essential for human adaptation",
+  "year": 2011,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Robert",
+    "Boyd"
+   ],
+   [
+    "Peter J.",
+    "Richerson"
+   ],
+   [
+    "Joseph",
+    "Henrich"
+   ]
+  ],
+  "volume": "108",
+  "issue": "supplement_2",
+  "page": "10918-10925",
+  "pmid": "21690340",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2011 Jun 28;108 Suppl 2(Suppl 2):10918-25. doi: \n10.1073/pnas.1100290108. Epub 2011 Jun 20.\n\nThe cultural niche: why social learning is essential for human adaptation.\n\nBoyd R(1), Richerson PJ, Henrich J.\n\nAuthor information:\n(1)Department of Anthropology, University of California, Los Angeles, CA 90095, \nUSA. rboyd@anthro.ucla.edu\n\nIn the last 60,000 y humans have expanded across the globe and now occupy a \nwider range than any other terrestrial species. Our ability to successfully \nadapt to such a diverse range of habitats is often explained in terms of our \ncognitive ability. Humans have relatively bigger brains and more computing power \nthan other animals, and this allows us to figure out how to live in a wide range \nof environments. Here we argue that humans may be smarter than other creatures, \nbut none of us is nearly smart enough to acquire all of the information \nnecessary to survive in any single habitat. In even the simplest foraging \nsocieties, people depend on a vast array of tools, detailed bodies of local \nknowledge, and complex social arrangements and often do not understand why these \ntools, beliefs, and behaviors are adaptive. We owe our success to our uniquely \ndeveloped ability to learn from others. This capacity enables humans to \ngradually accumulate information across generations and develop well-adapted \ntools, beliefs, and practices that are too complex for any single individual to \ninvent during their lifetime.\n\nDOI: 10.1073/pnas.1100290108\nPMCID: PMC3131818\nPMID: 21690340 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors declare no conflict of interest."
+ },
+ "anderson1981": {
+  "doi": "10.1038/290457a0",
+  "title": "Sequence and organization of the human mitochondrial genome",
+  "year": 1981,
+  "journal": "Nature",
+  "authors": [
+   [
+    "S.",
+    "Anderson"
+   ],
+   [
+    "A. T.",
+    "Bankier"
+   ],
+   [
+    "B. G.",
+    "Barrell"
+   ],
+   [
+    "M. H. L.",
+    "de Bruijn"
+   ],
+   [
+    "A. R.",
+    "Coulson"
+   ],
+   [
+    "J.",
+    "Drouin"
+   ],
+   [
+    "I. C.",
+    "Eperon"
+   ],
+   [
+    "D. P.",
+    "Nierlich"
+   ],
+   [
+    "B. A.",
+    "Roe"
+   ],
+   [
+    "F.",
+    "Sanger"
+   ],
+   [
+    "P. H.",
+    "Schreier"
+   ],
+   [
+    "A. J. H.",
+    "Smith"
+   ],
+   [
+    "R.",
+    "Staden"
+   ],
+   [
+    "I. G.",
+    "Young"
+   ]
+  ],
+  "volume": "290",
+  "issue": "5806",
+  "page": "457-465",
+  "pmid": "7219534",
+  "abstract": "1. Nature. 1981 Apr 9;290(5806):457-65. doi: 10.1038/290457a0.\n\nSequence and organization of the human mitochondrial genome.\n\nAnderson S, Bankier AT, Barrell BG, de Bruijn MH, Coulson AR, Drouin J, Eperon \nIC, Nierlich DP, Roe BA, Sanger F, Schreier PH, Smith AJ, Staden R, Young IG.\n\nThe complete sequence of the 16,569-base pair human mitochondrial genome is \npresented. The genes for the 12S and 16S rRNAs, 22 tRNAs, cytochrome c oxidase \nsubunits I, II and III, ATPase subunit 6, cytochrome b and eight other predicted \nprotein coding genes have been located. The sequence shows extreme economy in \nthat the genes have none or only a few noncoding bases between them, and in many \ncases the termination codons are not coded in the DNA but are created \npost-transcriptionally by polyadenylation of the mRNAs.\n\nDOI: 10.1038/290457a0\nPMID: 7219534 [Indexed for MEDLINE]"
+ },
+ "braude1988": {
+  "doi": "10.1038/332459a0",
+  "title": "Human gene expression first occurs between the four- and eight-cell stages of preimplantation development",
+  "year": 1988,
+  "journal": "Nature",
+  "authors": [
+   [
+    "Peter",
+    "Braude"
+   ],
+   [
+    "Virginia",
+    "Bolton"
+   ],
+   [
+    "Stephen",
+    "Moore"
+   ]
+  ],
+  "volume": "332",
+  "issue": "6163",
+  "page": "459-461",
+  "pmid": "3352746",
+  "abstract": "1. Nature. 1988 Mar 31;332(6163):459-61. doi: 10.1038/332459a0.\n\nHuman gene expression first occurs between the four- and eight-cell stages of \npreimplantation development.\n\nBraude P(1), Bolton V, Moore S.\n\nAuthor information:\n(1)Department of Obstetrics and Gynaecology, University of Cambridge, UK.\n\nThe earliest stages of development in most animals, including the few mammalian \nspecies that have been investigated, are regulated by maternally inherited \ninformation. Dependence on expression of the embryonic genome cannot be detected \nuntil the mid two-cell stage in the mouse, the four-cell stage in the pig (J. \nOsborn & C. Polge, personal communication), and the eight-cell stage in the \nsheep. Information about the timing of activation of the embryonic genome in the \nhuman is of relevance not only to the therapeutic practice of in vitro \nfertilization and embryo transfer (IVF), but more importantly for the successful \ndevelopment of techniques for the preimplantation diagnosis of certain inherited \ngenetic diseases. We describe here changes in the pattern of polypeptides \nsynthesized during the pre-implantation stages of human development, and \ndemonstrate that some of the major qualitative changes which occur between the \nfour- and eight-cell stages are dependent on transcription. In addition, it \nappears that cleavage is not sensitive to transcriptional inhibition until after \nthe four-cell stage.\n\nDOI: 10.1038/332459a0\nPMID: 3352746 [Indexed for MEDLINE]"
+ },
+ "tadros2009": {
+  "doi": "10.1242/dev.033183",
+  "title": "The maternal-to-zygotic transition: a play in two acts",
+  "year": 2009,
+  "journal": "Development",
+  "authors": [
+   [
+    "Wael",
+    "Tadros"
+   ],
+   [
+    "Howard D.",
+    "Lipshitz"
+   ]
+  ],
+  "volume": "136",
+  "issue": "18",
+  "page": "3033-3042",
+  "pmid": "19700615",
+  "abstract": "1. Development. 2009 Sep;136(18):3033-42. doi: 10.1242/dev.033183.\n\nThe maternal-to-zygotic transition: a play in two acts.\n\nTadros W(1), Lipshitz HD.\n\nAuthor information:\n(1)Department of Molecular Genetics, University of Toronto, 1 King's College \nCircle, Toronto, Ontario, Canada.\n\nAll animal embryos pass through a stage during which developmental control is \nhanded from maternally provided gene products to those synthesized from the \nzygotic genome. This maternal-to-zygotic transition (MZT) has been extensively \nstudied in model organisms, including echinoderms, nematodes, insects, fish, \namphibians and mammals. In all cases, the MZT can be subdivided into two \ninterrelated processes: first, a subset of maternal mRNAs and proteins is \neliminated; second, zygotic transcription is initiated. The timing and scale of \nthese two events differ across species, as do the cellular and morphogenetic \nprocesses that sculpt their embryos. In this article, we discuss conserved and \ndistinct features within the two component processes of the MZT.\n\nDOI: 10.1242/dev.033183\nPMID: 19700615 [Indexed for MEDLINE]"
+ },
+ "huttenlocher1979": {
+  "doi": "10.1016/0006-8993(79)90349-4",
+  "title": "Synaptic density in human frontal cortex \u2014 Developmental changes and effects of aging",
+  "year": 1979,
+  "journal": "Brain Research",
+  "authors": [
+   [
+    "Huttenlocher",
+    "Peter R."
+   ]
+  ],
+  "volume": "163",
+  "issue": "2",
+  "page": "195-205",
+  "pmid": "427544",
+  "abstract": "1. Brain Res. 1979 Mar 16;163(2):195-205. doi: 10.1016/0006-8993(79)90349-4.\n\nSynaptic density in human frontal cortex - developmental changes and effects of \naging.\n\nHuttenlocher PR.\n\nDensity of synaptic profiles in layer 3 of middle frontal gyrus was quantitated \nin 21 normal human brains ranging from newborn to age 90 years. Synaptic \nprofiles could be reliably demonstrated by the phosphotungstic acid method \n(Bloom and Aghajanian) in tissue fixed up to 36 h postmortem. Synaptic density \nwas constant throughout adult life (ages 16--72 years) with a mean of 11.05 X \n10(8) synapses/cu.mm +/- 0.41 S.E.M. There was a slight decline in synaptic \ndensity in brains of the aged (ages 74--90 years) with a mean of 9.56 X 10(8) \nsynapses/cu.mm +/- 0.28 S.E.M. in 4 samples (P less than 0.05). Synaptic density \nin neonatal brains was already high--in the range seen in adults. However, \nsynaptic morphology differed; immature profiles had an irregular presynaptic \ndense band instead of the separate presynaptic projections seen in mature \nsynapses. Synaptic density increased during infancy, reaching a maximum at age \n1--2 years which was about 50% above the adult mean. The decline in synaptic \ndensity observed between ages 2--16 years was accompanied by a slight decrease \nin neuronal density. Human cerebral cortex is one of a number of neuronal \nsystems in which loss of neurons and synapses appears to occur as a late \ndevelopmental event.\n\nDOI: 10.1016/0006-8993(79)90349-4\nPMID: 427544 [Indexed for MEDLINE]"
+ },
+ "petanjek2011": {
+  "doi": "10.1073/pnas.1105108108",
+  "title": "Extraordinary neoteny of synaptic spines in the human prefrontal cortex",
+  "year": 2011,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "Zdravko",
+    "Petanjek"
+   ],
+   [
+    "Milo\u0161",
+    "Juda\u0161"
+   ],
+   [
+    "Goran",
+    "\u0160imi\u0107"
+   ],
+   [
+    "Mladen Roko",
+    "Ra\u0161in"
+   ],
+   [
+    "Harry B. M.",
+    "Uylings"
+   ],
+   [
+    "Pasko",
+    "Rakic"
+   ],
+   [
+    "Ivica",
+    "Kostovi\u0107"
+   ]
+  ],
+  "volume": "108",
+  "issue": "32",
+  "page": "13281-13286",
+  "pmid": "21788513",
+  "abstract": "1. Proc Natl Acad Sci U S A. 2011 Aug 9;108(32):13281-6. doi: \n10.1073/pnas.1105108108. Epub 2011 Jul 25.\n\nExtraordinary neoteny of synaptic spines in the human prefrontal cortex.\n\nPetanjek Z(1), Juda\u0161 M, \u0160imic G, Rasin MR, Uylings HB, Rakic P, Kostovic I.\n\nAuthor information:\n(1)Croatian Institute for Brain Research, School of Medicine, University of \nZagreb, 10,000 Zagreb, Croatia.\n\nThe major mechanism for generating diversity of neuronal connections beyond \ntheir genetic determination is the activity-dependent stabilization and \nselective elimination of the initially overproduced synapses [Changeux JP, \nDanchin A (1976) Nature 264:705-712]. The largest number of supranumerary \nsynapses has been recorded in the cerebral cortex of human and nonhuman \nprimates. It is generally accepted that synaptic pruning in the cerebral cortex, \nincluding prefrontal areas, occurs at puberty and is completed during early \nadolescence [Huttenlocher PR, et al. (1979) Brain Res 163:195-205]. In the \npresent study we analyzed synaptic spine density on the dendrites of layer IIIC \ncortico-cortical and layer V cortico-subcortical projecting pyramidal neurons in \na large sample of human prefrontal cortices in subjects ranging in age from \nnewborn to 91 y. We confirm that dendritic spine density in childhood exceeds \nadult values by two- to threefold and begins to decrease during puberty. \nHowever, we also obtained evidence that overproduction and developmental \nremodeling, including substantial elimination of synaptic spines, continues \nbeyond adolescence and throughout the third decade of life before stabilizing at \nthe adult level. Such an extraordinarily long phase of developmental \nreorganization of cortical neuronal circuitry has implications for understanding \nthe effect of environmental impact on the development of human cognitive and \nemotional capacities as well as the late onset of human-specific \nneuropsychiatric disorders.\n\nDOI: 10.1073/pnas.1105108108\nPMCID: PMC3156171\nPMID: 21788513 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors declare no conflict of interest."
+ },
+ "plomin2015": {
+  "doi": "10.1038/mp.2014.105",
+  "title": "Genetics and intelligence differences: five special findings",
+  "year": 2014,
+  "journal": "Molecular Psychiatry",
+  "authors": [
+   [
+    "R",
+    "Plomin"
+   ],
+   [
+    "I J",
+    "Deary"
+   ]
+  ],
+  "volume": "20",
+  "issue": "1",
+  "page": "98-108",
+  "pmid": "25224258",
+  "abstract": "1. Mol Psychiatry. 2015 Feb;20(1):98-108. doi: 10.1038/mp.2014.105. Epub 2014 Sep\n 16.\n\nGenetics and intelligence differences: five special findings.\n\nPlomin R(1), Deary IJ(2).\n\nAuthor information:\n(1)King's College London, MRC Social, Genetic & Developmental Psychiatry Centre, \nInstitute of Psychiatry, DeCrespigny Park, London, UK.\n(2)1] Department of Psychology, University of Edinburgh, Edinburgh, UK [2] \nCentre for Cognitive Ageing and Cognitive Epidemiology, University of Edinburgh, \nEdinburgh, UK.\n\nIntelligence is a core construct in differential psychology and behavioural \ngenetics, and should be so in cognitive neuroscience. It is one of the best \npredictors of important life outcomes such as education, occupation, mental and \nphysical health and illness, and mortality. Intelligence is one of the most \nheritable behavioural traits. Here, we highlight five genetic findings that are \nspecial to intelligence differences and that have important implications for its \ngenetic architecture and for gene-hunting expeditions. (i) The heritability of \nintelligence increases from about 20% in infancy to perhaps 80% in later \nadulthood. (ii) Intelligence captures genetic effects on diverse cognitive and \nlearning abilities, which correlate phenotypically about 0.30 on average but \ncorrelate genetically about 0.60 or higher. (iii) Assortative mating is greater \nfor intelligence (spouse correlations ~0.40) than for other behavioural traits \nsuch as personality and psychopathology (~0.10) or physical traits such as \nheight and weight (~0.20). Assortative mating pumps additive genetic variance \ninto the population every generation, contributing to the high narrow \nheritability (additive genetic variance) of intelligence. (iv) Unlike \npsychiatric disorders, intelligence is normally distributed with a positive end \nof exceptional performance that is a model for 'positive genetics'. (v) \nIntelligence is associated with education and social class and broadens the \ncausal perspectives on how these three inter-correlated variables contribute to \nsocial mobility, and health, illness and mortality differences. These five \nfindings arose primarily from twin studies. They are being confirmed by the \nfirst new quantitative genetic technique in a century-Genome-wide Complex Trait \nAnalysis (GCTA)-which estimates genetic influence using genome-wide genotypes in \nlarge samples of unrelated individuals. Comparing GCTA results to the results of \ntwin studies reveals important insights into the genetic architecture of \nintelligence that are relevant to attempts to narrow the 'missing heritability' \ngap.\n\nDOI: 10.1038/mp.2014.105\nPMCID: PMC4270739\nPMID: 25224258 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors declare no conflict of interest."
+ },
+ "christley2009": {
+  "doi": "10.1093/bioinformatics/btn582",
+  "title": "Human genomes as email attachments",
+  "year": 2008,
+  "journal": "Bioinformatics",
+  "authors": [
+   [
+    "Scott",
+    "Christley"
+   ],
+   [
+    "Yiming",
+    "Lu"
+   ],
+   [
+    "Chen",
+    "Li"
+   ],
+   [
+    "Xiaohui",
+    "Xie"
+   ]
+  ],
+  "volume": "25",
+  "issue": "2",
+  "page": "274-275",
+  "pmid": "18996942",
+  "abstract": "1. Bioinformatics. 2009 Jan 15;25(2):274-5. doi: 10.1093/bioinformatics/btn582. \nEpub 2008 Nov 7.\n\nHuman genomes as email attachments.\n\nChristley S(1), Lu Y, Li C, Xie X.\n\nAuthor information:\n(1)Department of Computer Science, University of California Irvine, Irvine, CA \n92697, USA.\n\nThe amount of genomic sequence data being generated and made available through \npublic databases continues to increase at an ever-expanding rate. Downloading, \ncopying, sharing and manipulating these large datasets are becoming difficult \nand time consuming for researchers. We need to consider using advanced \ncompression techniques as part of a standard data format for genomic data. The \ninherent structure of genome data allows for more efficient lossless compression \nthan can be obtained through the use of generic compression programs. We apply a \nseries of techniques to James Watson's genome that in combination reduce it to a \nmere 4MB, small enough to be sent as an email attachment.\n\nDOI: 10.1093/bioinformatics/btn582\nPMID: 18996942 [Indexed for MEDLINE]"
+ },
+ "stanley2009": {
+  "doi": "10.1162/artl.2009.15.2.15202",
+  "title": "A Hypercube-Based Encoding for Evolving Large-Scale Neural Networks",
+  "year": 2009,
+  "journal": "Artificial Life",
+  "authors": [
+   [
+    "Kenneth O.",
+    "Stanley"
+   ],
+   [
+    "David B.",
+    "D'Ambrosio"
+   ],
+   [
+    "Jason",
+    "Gauci"
+   ]
+  ],
+  "volume": "15",
+  "issue": "2",
+  "page": "185-212",
+  "pmid": "19199382",
+  "abstract": "1. Artif Life. 2009 Spring;15(2):185-212. doi: 10.1162/artl.2009.15.2.15202.\n\nA hypercube-based encoding for evolving large-scale neural networks.\n\nStanley KO(1), D'Ambrosio DB, Gauci J.\n\nAuthor information:\n(1)School of Electrical Engineering and Computer Science, University of Central \nFlorida, Orlando, FL 32816-2362, USA. kstanley@cs.ucf.edu\n\nResearch in neuroevolution-that is, evolving artificial neural networks (ANNs) \nthrough evolutionary algorithms-is inspired by the evolution of biological \nbrains, which can contain trillions of connections. Yet while neuroevolution has \nproduced successful results, the scale of natural brains remains far beyond \nreach. This article presents a method called hypercube-based NeuroEvolution of \nAugmenting Topologies (HyperNEAT) that aims to narrow this gap. HyperNEAT \nemploys an indirect encoding called connective compositional pattern-producing \nnetworks (CPPNs) that can produce connectivity patterns with symmetries and \nrepeating motifs by interpreting spatial patterns generated within a hypercube \nas connectivity patterns in a lower-dimensional space. This approach can exploit \nthe geometry of the task by mapping its regularities onto the topology of the \nnetwork, thereby shifting problem difficulty away from dimensionality to the \nunderlying problem structure. Furthermore, connective CPPNs can represent the \nsame connectivity pattern at any resolution, allowing ANNs to scale to new \nnumbers of inputs and outputs without further evolution. HyperNEAT is \ndemonstrated through visual discrimination and food-gathering tasks, including \nsuccessful visual discrimination networks containing over eight million \nconnections. The main conclusion is that the ability to explore the space of \nregular connectivity patterns opens up a new class of complex high-dimensional \ntasks to neuroevolution.\n\nDOI: 10.1162/artl.2009.15.2.15202\nPMID: 19199382 [Indexed for MEDLINE]"
+ },
+ "hawrylycz2012": {
+  "doi": "10.1038/nature11405",
+  "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+  "year": 2012,
+  "journal": "Nature",
+  "authors": [
+   [
+    "Michael J.",
+    "Hawrylycz"
+   ],
+   [
+    "Ed S.",
+    "Lein"
+   ],
+   [
+    "Angela L.",
+    "Guillozet-Bongaarts"
+   ],
+   [
+    "Elaine H.",
+    "Shen"
+   ],
+   [
+    "Lydia",
+    "Ng"
+   ],
+   [
+    "Jeremy A.",
+    "Miller"
+   ],
+   [
+    "Louie N.",
+    "van de Lagemaat"
+   ],
+   [
+    "Kimberly A.",
+    "Smith"
+   ],
+   [
+    "Amanda",
+    "Ebbert"
+   ],
+   [
+    "Zackery L.",
+    "Riley"
+   ],
+   [
+    "Chris",
+    "Abajian"
+   ],
+   [
+    "Christian F.",
+    "Beckmann"
+   ],
+   [
+    "Amy",
+    "Bernard"
+   ],
+   [
+    "Darren",
+    "Bertagnolli"
+   ],
+   [
+    "Andrew F.",
+    "Boe"
+   ],
+   [
+    "Preston M.",
+    "Cartagena"
+   ],
+   [
+    "M. Mallar",
+    "Chakravarty"
+   ],
+   [
+    "Mike",
+    "Chapin"
+   ],
+   [
+    "Jimmy",
+    "Chong"
+   ],
+   [
+    "Rachel A.",
+    "Dalley"
+   ],
+   [
+    "Barry David",
+    "Daly"
+   ],
+   [
+    "Chinh",
+    "Dang"
+   ],
+   [
+    "Suvro",
+    "Datta"
+   ],
+   [
+    "Nick",
+    "Dee"
+   ],
+   [
+    "Tim A.",
+    "Dolbeare"
+   ],
+   [
+    "Vance",
+    "Faber"
+   ],
+   [
+    "David",
+    "Feng"
+   ],
+   [
+    "David R.",
+    "Fowler"
+   ],
+   [
+    "Jeff",
+    "Goldy"
+   ],
+   [
+    "Benjamin W.",
+    "Gregor"
+   ],
+   [
+    "Zeb",
+    "Haradon"
+   ],
+   [
+    "David R.",
+    "Haynor"
+   ],
+   [
+    "John G.",
+    "Hohmann"
+   ],
+   [
+    "Steve",
+    "Horvath"
+   ],
+   [
+    "Robert E.",
+    "Howard"
+   ],
+   [
+    "Andreas",
+    "Jeromin"
+   ],
+   [
+    "Jayson M.",
+    "Jochim"
+   ],
+   [
+    "Marty",
+    "Kinnunen"
+   ],
+   [
+    "Christopher",
+    "Lau"
+   ],
+   [
+    "Evan T.",
+    "Lazarz"
+   ],
+   [
+    "Changkyu",
+    "Lee"
+   ],
+   [
+    "Tracy A.",
+    "Lemon"
+   ],
+   [
+    "Ling",
+    "Li"
+   ],
+   [
+    "Yang",
+    "Li"
+   ],
+   [
+    "John A.",
+    "Morris"
+   ],
+   [
+    "Caroline C.",
+    "Overly"
+   ],
+   [
+    "Patrick D.",
+    "Parker"
+   ],
+   [
+    "Sheana E.",
+    "Parry"
+   ],
+   [
+    "Melissa",
+    "Reding"
+   ],
+   [
+    "Joshua J.",
+    "Royall"
+   ],
+   [
+    "Jay",
+    "Schulkin"
+   ],
+   [
+    "Pedro Adolfo",
+    "Sequeira"
+   ],
+   [
+    "Clifford R.",
+    "Slaughterbeck"
+   ],
+   [
+    "Simon C.",
+    "Smith"
+   ],
+   [
+    "Andy J.",
+    "Sodt"
+   ],
+   [
+    "Susan M.",
+    "Sunkin"
+   ],
+   [
+    "Beryl E.",
+    "Swanson"
+   ],
+   [
+    "Marquis P.",
+    "Vawter"
+   ],
+   [
+    "Derric",
+    "Williams"
+   ],
+   [
+    "Paul",
+    "Wohnoutka"
+   ],
+   [
+    "H. Ronald",
+    "Zielke"
+   ],
+   [
+    "Daniel H.",
+    "Geschwind"
+   ],
+   [
+    "Patrick R.",
+    "Hof"
+   ],
+   [
+    "Stephen M.",
+    "Smith"
+   ],
+   [
+    "Christof",
+    "Koch"
+   ],
+   [
+    "Seth G. N.",
+    "Grant"
+   ],
+   [
+    "Allan R.",
+    "Jones"
+   ]
+  ],
+  "volume": "489",
+  "issue": "7416",
+  "page": "391-399",
+  "pmid": "22996553",
+  "abstract": "1. Nature. 2012 Sep 20;489(7416):391-399. doi: 10.1038/nature11405.\n\nAn anatomically comprehensive atlas of the adult human brain transcriptome.\n\nHawrylycz MJ(#)(1), Lein ES(#)(1), Guillozet-Bongaarts AL(1), Shen EH(1), Ng \nL(1), Miller JA(1), van de Lagemaat LN(2), Smith KA(1), Ebbert A(1), Riley \nZL(1), Abajian C(1), Beckmann CF(3), Bernard A(1), Bertagnolli D(1), Boe AF(1), \nCartagena PM(4), Chakravarty MM(5), Chapin M(1), Chong J(1), Dalley RA(1), David \nDaly B(6), Dang C(1), Datta S(1), Dee N(1), Dolbeare TA(1), Faber V(1), Feng \nD(1), Fowler DR(7), Goldy J(1), Gregor BW(1), Haradon Z(1), Haynor DR(8), \nHohmann JG(1), Horvath S(9), Howard RE(1), Jeromin A(10), Jochim JM(1), Kinnunen \nM(1), Lau C(1), Lazarz ET(1), Lee C(1), Lemon TA(1), Li L(11), Li Y(1), Morris \nJA(1), Overly CC(1), Parker PD(1), Parry SE(1), Reding M(1), Royall JJ(1), \nSchulkin J(12), Sequeira PA(13), Slaughterbeck CR(1), Smith SC(14), Sodt AJ(1), \nSunkin SM(1), Swanson BE(1), Vawter MP(13), Williams D(1), Wohnoutka P(1), \nZielke HR(15), Geschwind DH(16), Hof PR(17), Smith SM(18), Koch C(19), Grant \nSGN(2), Jones AR(1).\n\nAuthor information:\n(1)Allen Institute for Brain Science, Seattle, Washington 98103, USA.\n(2)Genes to Cognition Programme, Edinburgh University, Edinburgh EH16 4SB, UK.\n(3)MIRA Institute, University of Twente & Donders Institute, Radboud University \nNijmegen, Nijmegen, Netherlands.\n(4)Department of Psychiatry & Human Behavior, University of California, Irvine, \nCalifornia 92697, USA.\n(5)Allen Institute for Brain Science, Seattle, Washington 98103, USA; Kimel \nFamily Translational Imaging-Genetics Laboratory, Centre for Addiction and \nMental Health Toronto, Ontario M5S 2S1, Canada.\n(6)University of Maryland School of Medicine, Department of Diagnostic \nRadiology, University of Maryland Medical Center, Baltimore, Maryland 21201, \nUSA.\n(7)Department of Pathology, University of Maryland School of Medicine, \nBaltimore, Maryland 21201, USA.\n(8)Department of Radiology, University of Washington, Seattle, Washington 98195, \nUSA.\n(9)Department of Human Genetics, Gonda Research Center, David Geffen School of \nMedicine, Los Angeles, California 90095, USA.\n(10)Banyan Biomarkers, Inc., Alachua, Florida 32615, USA.\n(11)Office of the Chief Medical Examiner, Baltimore, MD, Department of \nPediatrics, University of Maryland, Baltimore, Maryland 21201, USA.\n(12)Department of Neuroscience, Georgetown University, School of Medicine, \nWashington DC 20007, USA.\n(13)Functional Genomics Laboratory, Department of Psychiatry & Human Behavior, \nSchool of Medicine, University of California, Irvine, California 92697, USA.\n(14)Histion LLC, Everett, Washington 98204, USA.\n(15)The Eunice Kennedy Shriver NICHD Brain and Tissue Bank for Developmental \nDisorders, University of Maryland, Baltimore, Maryland 21201, USA.\n(16)Program in Neurogenetics, Department of Neurology and Department of Human \nGenetics, and Semel Institute, David Geffen School of Medicine-UCLA, Los \nAngeles, California 90095, USA.\n(17)Fishberg Department of Neuroscience and Friedman Brain Institute, Mount \nSinai School of Medicine, New York, New York 10029, USA.\n(18)FMRIB, Oxford University, Oxford OX3 9DU, UK.\n(19)Allen Institute for Brain Science, Seattle, Washington 98103, USA; \nComputation & Neural Systems, California Institute of Technology, Pasadena, \nCalifornia 91125, USA.\n(#)Contributed equally\n\nComment in\n    Nat Rev Neurosci. 2012 Nov;13(11):737. doi: 10.1038/nrn3370.\n    Nat Methods. 2012 Nov;9(11):1044-5. doi: 10.1038/nmeth.2236.\n\nNeuroanatomically precise, genome-wide maps of transcript distributions are \ncritical resources to complement genomic sequence data and to correlate \nfunctional and genetic brain architecture. Here we describe the generation and \nanalysis of a transcriptional atlas of the adult human brain, comprising \nextensive histological analysis and comprehensive microarray profiling of \u223c900 \nneuroanatomically precise subdivisions in two individuals. Transcriptional \nregulation varies enormously by anatomical location, with different regions and \ntheir constituent cell types displaying robust molecular signatures that are \nhighly conserved between individuals. Analysis of differential gene expression \nand gene co-expression relationships demonstrates that brain-wide variation \nstrongly reflects the distributions of major cell classes such as neurons, \noligodendrocytes, astrocytes and microglia. Local neighbourhood relationships \nbetween fine anatomical subdivisions are associated with discrete neuronal \nsubtypes and genes involved with synaptic transmission. The neocortex displays a \nrelatively homogeneous transcriptional pattern, but with distinct features \nassociated selectively with primary sensorimotor cortices and with enriched \nfrontal lobe expression. Notably, the spatial topography of the neocortex is \nstrongly reflected in its molecular topography-the closer two cortical regions, \nthe more similar their transcriptomes. This freely accessible online data \nresource forms a high-resolution transcriptional baseline for neurogenetic \nstudies of normal and abnormal human brain function.\n\nDOI: 10.1038/nature11405\nPMCID: PMC4243026\nPMID: 22996553 [Indexed for MEDLINE]"
+ },
+ "sperry1963": {
+  "doi": "10.1073/pnas.50.4.703",
+  "title": "CHEMOAFFINITY IN THE ORDERLY GROWTH OF NERVE FIBER PATTERNS AND CONNECTIONS",
+  "year": 1963,
+  "journal": "Proceedings of the National Academy of Sciences",
+  "authors": [
+   [
+    "R. W.",
+    "Sperry"
+   ]
+  ],
+  "volume": "50",
+  "issue": "4",
+  "page": "703-710",
+  "pmid": "14077501",
+  "abstract": "1. Proc Natl Acad Sci U S A. 1963 Oct;50(4):703-10. doi: 10.1073/pnas.50.4.703.\n\nCHEMOAFFINITY IN THE ORDERLY GROWTH OF NERVE FIBER PATTERNS AND CONNECTIONS.\n\nSPERRY RW.\n\nDOI: 10.1073/pnas.50.4.703\nPMCID: PMC221249\nPMID: 14077501 [Indexed for MEDLINE]"
+ },
+ "attwell2001": {
+  "doi": "10.1097/00004647-200110000-00001",
+  "title": "An Energy Budget for Signaling in the Grey Matter of the Brain",
+  "year": 2001,
+  "journal": "Journal of Cerebral Blood Flow &amp; Metabolism",
+  "authors": [
+   [
+    "David",
+    "Attwell"
+   ],
+   [
+    "Simon B.",
+    "Laughlin"
+   ]
+  ],
+  "volume": "21",
+  "issue": "10",
+  "page": "1133-1145",
+  "pmid": "11598490",
+  "abstract": "1. J Cereb Blood Flow Metab. 2001 Oct;21(10):1133-45. doi: \n10.1097/00004647-200110000-00001.\n\nAn energy budget for signaling in the grey matter of the brain.\n\nAttwell D(1), Laughlin SB.\n\nAuthor information:\n(1)Department of Physiology, University College London, London, UK.\n\nAnatomic and physiologic data are used to analyze the energy expenditure on \ndifferent components of excitatory signaling in the grey matter of rodent brain. \nAction potentials and postsynaptic effects of glutamate are predicted to consume \nmuch of the energy (47% and 34%, respectively), with the resting potential \nconsuming a smaller amount (13%), and glutamate recycling using only 3%. Energy \nusage depends strongly on action potential rate--an increase in activity of 1 \naction potential/cortical neuron/s will raise oxygen consumption by 145 mL/100 g \ngrey matter/h. The energy expended on signaling is a large fraction of the total \nenergy used by the brain; this favors the use of energy efficient neural codes \nand wiring patterns. Our estimates of energy usage predict the use of \ndistributed codes, with <or=15% of neurons simultaneously active, to reduce \nenergy consumption and allow greater computing power from a fixed number of \nneurons. Functional magnetic resonance imaging signals are likely to be \ndominated by changes in energy usage associated with synaptic currents and \naction potential propagation.\n\nDOI: 10.1097/00004647-200110000-00001\nPMID: 11598490 [Indexed for MEDLINE]"
+ },
+ "laughlin1998": {
+  "doi": "10.1038/236",
+  "title": "The metabolic cost of neural information",
+  "year": 1998,
+  "journal": "Nature Neuroscience",
+  "authors": [
+   [
+    "Simon B.",
+    "Laughlin"
+   ],
+   [
+    "Rob R.",
+    "de Ruyter van Steveninck"
+   ],
+   [
+    "John C.",
+    "Anderson"
+   ]
+  ],
+  "volume": "1",
+  "issue": "1",
+  "page": "36-41",
+  "pmid": "10195106",
+  "abstract": "1. Nat Neurosci. 1998 May;1(1):36-41. doi: 10.1038/236.\n\nThe metabolic cost of neural information.\n\nLaughlin SB(1), de Ruyter van Steveninck RR, Anderson JC.\n\nAuthor information:\n(1)Department of Zoology, University of Cambridge, UK. SL104@cam.ac.uk\n\nWe derive experimentally based estimates of the energy used by neural mechanisms \nto code known quantities of information. Biophysical measurements from cells in \nthe blowfly retina yield estimates of the ATP required to generate graded \n(analog) electrical signals that transmit known amounts of information. Energy \nconsumption is several orders of magnitude greater than the thermodynamic \nminimum. It costs 10(4) ATP molecules to transmit a bit at a chemical synapse, \nand 10(6)-10(7) ATP for graded signals in an interneuron or a photoreceptor, or \nfor spike coding. Therefore, in noise-limited signaling systems, a weak pathway \nof low capacity transmits information more economically, which promotes the \ndistribution of information among multiple pathways.\n\nDOI: 10.1038/236\nPMID: 10195106 [Indexed for MEDLINE]"
+ },
+ "isler2009": {
+  "doi": "10.1016/j.jhevol.2009.04.009",
+  "title": "The Expensive Brain: A framework for explaining evolutionary changes in brain size",
+  "year": 2009,
+  "journal": "Journal of Human Evolution",
+  "authors": [
+   [
+    "Karin",
+    "Isler"
+   ],
+   [
+    "Carel P.",
+    "van Schaik"
+   ]
+  ],
+  "volume": "57",
+  "issue": "4",
+  "page": "392-400",
+  "pmid": "19732937",
+  "abstract": "1. J Hum Evol. 2009 Oct;57(4):392-400. doi: 10.1016/j.jhevol.2009.04.009. Epub\n2009  Sep 3.\n\nThe Expensive Brain: a framework for explaining evolutionary changes in brain \nsize.\n\nIsler K(1), van Schaik CP.\n\nAuthor information:\n(1)Anthropological Institute and Museum, University of Z\u00fcrich, \nWinterthurerstrasse 190, CH-8057 Z\u00fcrich, Switzerland. kisler@aim.uzh.ch\n\nTo explain variation in relative brain size among homoiothermic vertebrates, we \npropose the Expensive Brain hypothesis as a unifying explanatory framework. It \nclaims that the costs of a relatively large brain must be met by any combination \nof increased total energy turnover or reduced energy allocation to another \nexpensive function such as digestion, locomotion, or production (growth and \nreproduction). Focusing on the energetic costs of brain enlargement, a \ncomparative analysis of the largest mammalian sample assembled to date shows \nthat an increase in brain size leads to larger neonates among all mammals and a \nlonger period of immaturity among monotokous precocial species, but not among \nthe polytokous altricial ones, who instead reduce their litter size. Relatively \nlarge brained mammals, altricial and precocial, also show reduced annual \nfertility rates as compared to their smaller brained relatives, but allomaternal \nenergy inputs allow some cooperatively breeding altricial carnivores to produce \neven more offspring in a shorter time despite having a relatively large brain. \nThus, the Expensive Brain framework explains why brain size is linked to life \nhistory pace in some, but not all mammalian lineages. This framework encompasses \nother hypotheses of energetic constraints on brain size variation and is also \ncompatible with the Brain Malnutrition Risk hypothesis, but the absence of a \nmammal-wide correlation between brain size and immature period argues against \nthe Needing-to-Learn explanation for slower development among large brained \nmammals.\n\nDOI: 10.1016/j.jhevol.2009.04.009\nPMID: 19732937 [Indexed for MEDLINE]"
+ },
+ "silva2020": {
+  "doi": "10.1093/gigascience/giaa119",
+  "title": "Efficient DNA sequence compression with neural networks",
+  "year": 2020,
+  "journal": "GigaScience",
+  "authors": [
+   [
+    "Milton",
+    "Silva"
+   ],
+   [
+    "Diogo",
+    "Pratas"
+   ],
+   [
+    "Armando J",
+    "Pinho"
+   ]
+  ],
+  "volume": "9",
+  "issue": "11",
+  "page": "giaa119",
+  "pmid": "33179040",
+  "abstract": "1. Gigascience. 2020 Nov 11;9(11):giaa119. doi: 10.1093/gigascience/giaa119.\n\nEfficient DNA sequence compression with neural networks.\n\nSilva M(1)(2), Pratas D(1)(2)(3), Pinho AJ(1)(2).\n\nAuthor information:\n(1)Institute of Electronics and Informatics Engineering of Aveiro, University of \nAveiro, Campus Universit\u00e1rio de Santiago, 3810-193 Aveiro, Portugal.\n(2)Department of Electronics Telecommunications and Informatics, University of \nAveiro, Campus Universit\u00e1rio de Santiago, 3810-193 Aveiro, Portugal.\n(3)Department of Virology, University of Helsinki, Haartmaninkatu 3, 00014 \nHelsinki, Finland.\n\nBACKGROUND: The increasing production of genomic data has led to an intensified \nneed for models that can cope efficiently with the lossless compression of DNA \nsequences. Important applications include long-term storage and \ncompression-based data analysis. In the literature, only a few recent articles \npropose the use of neural networks for DNA sequence compression. However, they \nfall short when compared with specific DNA compression tools, such as GeCo2. \nThis limitation is due to the absence of models specifically designed for DNA \nsequences. In this work, we combine the power of neural networks with specific \nDNA models. For this purpose, we created GeCo3, a new genomic sequence \ncompressor that uses neural networks for mixing multiple context and \nsubstitution-tolerant context models.\nFINDINGS: We benchmark GeCo3 as a reference-free DNA compressor in 5 datasets, \nincluding a balanced and comprehensive dataset of DNA sequences, the \nY-chromosome and human mitogenome, 2 compilations of archaeal and virus genomes, \n4 whole genomes, and 2 collections of FASTQ data of a human virome and ancient \nDNA. GeCo3 achieves a solid improvement in compression over the previous version \n(GeCo2) of $2.4\\%$, $7.1\\%$, $6.1\\%$, $5.8\\%$, and $6.0\\%$, respectively. To \ntest its performance as a reference-based DNA compressor, we benchmark GeCo3 in \n4 datasets constituted by the pairwise compression of the chromosomes of the \ngenomes of several primates. GeCo3 improves the compression in $12.4\\%$, \n$11.7\\%$, $10.8\\%$, and $10.1\\%$ over the state of the art. The cost of this \ncompression improvement is some additional computational time (1.7-3 times \nslower than GeCo2). The RAM use is constant, and the tool scales efficiently, \nindependently of the sequence size. Overall, these values outperform the state \nof the art.\nCONCLUSIONS: GeCo3 is a genomic sequence compressor with a neural network mixing \napproach that provides additional gains over top specific genomic compressors. \nThe proposed mixing method is portable, requiring only the probabilities of the \nmodels as inputs, providing easy adaptation to other data compressors or \ncompression-based data analysis tools. GeCo3 is released under GPLv3 and is \navailable for free download at https://github.com/cobilab/geco3.\n\n\u00a9 The Author(s) 2020. Published by Oxford University Press GigaScience.\n\nDOI: 10.1093/gigascience/giaa119\nPMCID: PMC7657843\nPMID: 33179040 [Indexed for MEDLINE]\n\nConflict of interest statement: The authors declare that they have no competing \ninterests."
+ },
+ "shannon1948": {
+  "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+  "title": "A Mathematical Theory of Communication",
+  "year": 1948,
+  "journal": "Bell System Technical Journal",
+  "authors": [
+   [
+    "C. E.",
+    "Shannon"
+   ]
+  ],
+  "volume": "27",
+  "issue": "3",
+  "page": "379-423"
+ },
+ "sjostedt2020": {
+  "doi": "10.1126/science.aay5947",
+  "title": "An atlas of the protein-coding genes in the human, pig, and mouse brain",
+  "year": 2020,
+  "journal": "Science",
+  "authors": [
+   [
+    "Evelina",
+    "Sj\u00f6stedt"
+   ],
+   [
+    "Wen",
+    "Zhong"
+   ],
+   [
+    "Linn",
+    "Fagerberg"
+   ],
+   [
+    "Max",
+    "Karlsson"
+   ],
+   [
+    "Nicholas",
+    "Mitsios"
+   ],
+   [
+    "Csaba",
+    "Adori"
+   ],
+   [
+    "Per",
+    "Oksvold"
+   ],
+   [
+    "Fredrik",
+    "Edfors"
+   ],
+   [
+    "Agnieszka",
+    "Limiszewska"
+   ],
+   [
+    "Feria",
+    "Hikmet"
+   ],
+   [
+    "Jinrong",
+    "Huang"
+   ],
+   [
+    "Yutao",
+    "Du"
+   ],
+   [
+    "Lin",
+    "Lin"
+   ],
+   [
+    "Zhanying",
+    "Dong"
+   ],
+   [
+    "Ling",
+    "Yang"
+   ],
+   [
+    "Xin",
+    "Liu"
+   ],
+   [
+    "Hui",
+    "Jiang"
+   ],
+   [
+    "Xun",
+    "Xu"
+   ],
+   [
+    "Jian",
+    "Wang"
+   ],
+   [
+    "Huanming",
+    "Yang"
+   ],
+   [
+    "Lars",
+    "Bolund"
+   ],
+   [
+    "Adil",
+    "Mardinoglu"
+   ],
+   [
+    "Cheng",
+    "Zhang"
+   ],
+   [
+    "Kalle",
+    "von Feilitzen"
+   ],
+   [
+    "Cecilia",
+    "Lindskog"
+   ],
+   [
+    "Fredrik",
+    "Pont\u00e9n"
+   ],
+   [
+    "Yonglun",
+    "Luo"
+   ],
+   [
+    "Tomas",
+    "H\u00f6kfelt"
+   ],
+   [
+    "Mathias",
+    "Uhl\u00e9n"
+   ],
+   [
+    "Jan",
+    "Mulder"
+   ]
+  ],
+  "volume": "367",
+  "issue": "6482",
+  "page": "eaay5947",
+  "pmid": "32139519",
+  "abstract": "1. Science. 2020 Mar 6;367(6482):eaay5947. doi: 10.1126/science.aay5947.\n\nAn atlas of the protein-coding genes in the human, pig, and mouse brain.\n\nSj\u00f6stedt E(1)(2), Zhong W(2), Fagerberg L(2), Karlsson M(2), Mitsios N(1), Adori \nC(1), Oksvold P(2), Edfors F(2), Limiszewska A(1), Hikmet F(3), Huang \nJ(4)(5)(6)(7), Du Y(5)(8), Lin L(4)(6), Dong Z(4)(5)(6), Yang L(4)(5)(6), Liu \nX(5)(8), Jiang H(9), Xu X(5)(8), Wang J(5)(8), Yang H(5)(8), Bolund L(4)(5)(6), \nMardinoglu A(2), Zhang C(2), von Feilitzen K(2), Lindskog C(3), Pont\u00e9n F(3), Luo \nY(4)(5)(6), H\u00f6kfelt T(1), Uhl\u00e9n M(10)(2), Mulder J(10).\n\nAuthor information:\n(1)Department of Neuroscience, Karolinska Institutet, 171 77 Stockholm, Sweden.\n(2)Department of Protein Science, Science for Life Laboratory, KTH-Royal \nInstitute of Technology, 17121 Stockholm, Sweden.\n(3)Department of Immunology, Genetics and Pathology, Uppsala University, 751 85 \nUppsala, Sweden.\n(4)Lars Bolund Institute of Regenerative Medicine, BGI-Qingdao, Qingdao 266555, \nChina.\n(5)BGI-Shenzhen, Shenzhen 518083, China.\n(6)Department of Biomedicine, Aarhus University, 80000 Aarhus, Denmark.\n(7)Department of Biology, University of Copenhagen, 2100 Copenhagen, Denmark.\n(8)China National GeneBank, BGI-Shenzhen, Shenzhen 518083, China.\n(9)MGI, BGI-Shenzhen, Shenzhen 518083, China.\n(10)Department of Neuroscience, Karolinska Institutet, 171 77 Stockholm, Sweden. \nmathias.uhlen@scilifelab.se jan.mulder@ki.se.\n\nThe brain, with its diverse physiology and intricate cellular organization, is \nthe most complex organ of the mammalian body. To expand our basic understanding \nof the neurobiology of the brain and its diseases, we performed a comprehensive \nmolecular dissection of 10 major brain regions and multiple subregions using a \nvariety of transcriptomics methods and antibody-based mapping. This analysis was \ncarried out in the human, pig, and mouse brain to allow the identification of \nregional expression profiles, as well as to study similarities and differences \nin expression levels between the three species. The resulting data have been \nmade available in an open-access Brain Atlas resource, part of the Human Protein \nAtlas, to allow exploration and comparison of the expression of individual \nprotein-coding genes in various parts of the mammalian brain.\n\nCopyright \u00a9 2020 The Authors, some rights reserved; exclusive licensee American \nAssociation for the Advancement of Science. No claim to original U.S. Government \nWorks.\n\nDOI: 10.1126/science.aay5947\nPMID: 32139519 [Indexed for MEDLINE]"
+ },
+ "herculano2009": {
+  "doi": "10.3389/neuro.09.031.2009",
+  "title": "The human brain in numbers: a linearly scaled-up primate brain",
+  "year": 2009,
+  "journal": "Frontiers in Human Neuroscience",
+  "authors": [
+   [
+    "Suzana",
+    "Herculano-Houzel"
+   ]
+  ],
+  "volume": "3",
+  "issue": null,
+  "page": null,
+  "pmid": "19915731",
+  "abstract": "1. Front Hum Neurosci. 2009 Nov 9;3:31. doi: 10.3389/neuro.09.031.2009.\neCollection  2009.\n\nThe human brain in numbers: a linearly scaled-up primate brain.\n\nHerculano-Houzel S(1).\n\nAuthor information:\n(1)Instituto de Ci\u00eancias Biom\u00e9dicas, Universidade Federal do Rio de Janeiro Rio \nde Janeiro, Brasil. suzanahh@gmail.com\n\nThe human brain has often been viewed as outstanding among mammalian brains: the \nmost cognitively able, the largest-than-expected from body size, endowed with an \noverdeveloped cerebral cortex that represents over 80% of brain mass, and \npurportedly containing 100 billion neurons and 10x more glial cells. Such \nuniqueness was seemingly necessary to justify the superior cognitive abilities \nof humans over larger-brained mammals such as elephants and whales. However, our \nrecent studies using a novel method to determine the cellular composition of the \nbrain of humans and other primates as well as of rodents and insectivores show \nthat, since different cellular scaling rules apply to the brains within these \norders, brain size can no longer be considered a proxy for the number of neurons \nin the brain. These studies also showed that the human brain is not exceptional \nin its cellular composition, as it was found to contain as many neuronal and \nnon-neuronal cells as would be expected of a primate brain of its size. \nAdditionally, the so-called overdeveloped human cerebral cortex holds only 19% \nof all brain neurons, a fraction that is similar to that found in other mammals. \nIn what regards absolute numbers of neurons, however, the human brain does have \ntwo advantages compared to other mammalian brains: compared to rodents, and \nprobably to whales and elephants as well, it is built according to the very \neconomical, space-saving scaling rules that apply to other primates; and, among \neconomically built primate brains, it is the largest, hence containing the most \nneurons. These findings argue in favor of a view of cognitive abilities that is \ncentered on absolute numbers of neurons, rather than on body size or \nencephalization, and call for a re-examination of several concepts related to \nthe exceptionality of the human brain.\n\nDOI: 10.3389/neuro.09.031.2009\nPMCID: PMC2776484\nPMID: 19915731"
+ },
+ "aiello1995": {
+  "doi": "10.1086/204350",
+  "title": "The Expensive-Tissue Hypothesis: The Brain and the Digestive System in Human and Primate Evolution",
+  "year": 1995,
+  "journal": "Current Anthropology",
+  "authors": [
+   [
+    "Leslie C.",
+    "Aiello"
+   ],
+   [
+    "Peter",
+    "Wheeler"
+   ]
+  ],
+  "volume": "36",
+  "issue": "2",
+  "page": "199-221",
+  "pmid": "36287187",
+  "abstract": "1. Aging (Albany NY). 2022 Oct 26;14(20):8411-8436. doi: 10.18632/aging.204350. \nEpub 2022 Oct 26.\n\nZNF320 is a hypomethylated prognostic biomarker involved in immune infiltration \nof hepatocellular carcinoma and associated with cell cycle.\n\nZhen J(1)(2), Ke Y(2), Pan J(2), Zhou M(2), Zeng H(2), Song G(2), Yu Z(2), Fu \nB(2), Liu Y(2), Huang D(3), Wu H(4).\n\nAuthor information:\n(1)Second Affiliated Hospital of Nanchang University, Nanchang, China.\n(2)Second College of Clinical Medicine, Nanchang University, Nanchang, China.\n(3)Department of Thyroid Surgery, Second Affiliated Hospital of Nanchang \nUniversity, Nanchang, China.\n(4)Department of Science and Technology, Second Affiliated Hospital of Nanchang \nUniversity, Nanchang, China.\n\nHepatocellular carcinoma (HCC) is one of the most deadly and common malignant \ncancers around the world, and the prognosis of HCC patients is not optimistic. \nZNF320 belongs to Kr\u00fcppel like zinc finger gene family. However, no studies have \nfocused on the influence of ZNF320 in HCC. We first analyzed ZNF320 expression \nin HCC by using data from TCGA and ICGC, then conducted a joint analysis with \nTIMER and UALCAN, and validated by immunohistochemistry in clinical HCC samples. \nThen we applied UALCAN to explore the correlation between ZNF320 expression and \nclinicopathological characteristics. Consequently, using Kaplan-Meier Plotter \nanalysis and the Cox regression, we can predict the prognostic value of ZNF320 \nfor HCC patients. Next, the analysis by GO, KEGG, and GSEA revealed that ZNF320 \nwas significantly correlated to cell cycle and immunity. Finally, TIMER and \nGEPIA analysis verified that ZNF320 expression is closely related to tumor \ninfiltrating immune cells (TIIC), including B cells, CD8+ T cells, CD4+ T cells, \nmacrophages, neutrophils, and dendritic cells. The analysis of the TCGA and ICGC \ndata sets revealed that ZNF320 expression was significantly correlated with m6A \nrelated genes (RBMX, YTHDF1, and METTL3). In conclusion, ZNF320 may be a \nprognostic biomarker related to immunity as a candidate for liver cancer.\n\nDOI: 10.18632/aging.204350\nPMCID: PMC9648795\nPMID: 36287187 [Indexed for MEDLINE]\n\nConflict of interest statement: CONFLICTS OF INTEREST: The authors declare that \nthey have no conflicts of interest."
+ },
+ "rissanen1978": {
+  "doi": "10.1016/0005-1098(78)90005-5",
+  "title": "Modeling by shortest data description",
+  "year": 1978,
+  "journal": "Automatica",
+  "authors": [
+   [
+    "J.",
+    "Rissanen"
+   ]
+  ],
+  "volume": "14",
+  "issue": "5",
+  "page": "465-471"
+ }
+}

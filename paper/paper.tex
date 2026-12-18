@@ -1,0 +1,149 @@
+% Built with the research production line in /workspace/research/_pipeline (official NeurIPS 2026 style, preprint mode).
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts,amsmath,amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\graphicspath{{../figures/}}
+\newcommand{\q}[1]{\lq\lq #1''}
+\newcommand{\position}[1]{\par\smallskip\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small\textbf{Position (opinion).} #1}}\par\smallskip}
+
+\title{The Genome Is a Decoder Prompt, Not a Checkpoint:\\An Information-Theoretic Comparison of Biological\\and Neural Network \q{Seeds} of Intelligence}
+
+\author{%
+  Jian Hong (Gerald) Oo\\
+  AI Engineer, Ascend AI FAE, Huawei International\\
+  \texttt{oojianhongg@gmail.com}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+It is tempting to describe a sperm cell, or the genome it carries, as \q{compressed intelligence}: a tiny file that expands into a thinking brain, much as a small checkpoint expands into a capable neural network. We argue that this picture is wrong in a precise, measurable way. Using only published inputs and two small measurements of our own, we build an information budget for the human genome, the adult brain and current large language model (LLM) checkpoints. The haploid human genome holds at most $6.11\times10^{9}$ bits (764\,MB) at two bits per base, and only about 63\,MB of it (8.2\%) is under detectable selection. Listing the neocortex's wiring and synaptic strengths explicitly would take about $6.2\times10^{15}$ bits (about 770\,TB), roughly $10^{6}$ times the raw genome and $1.2\times10^{7}$ times its constrained part. A 16-bit Llama~3.1 405B checkpoint is about 1{,}060 raw genomes. Our own measurements show that human DNA (chromosome~21) shrinks only to 85\% of its two-bit size under a general-purpose compressor, and the 16-bit weights of a trained 70M-parameter network shrink to 86\%, close to Gaussian noise (89\%): neither seed is a redundant archive. The gap between seed and result is closed by things the seed does not contain: the egg's maternal machinery, which runs the embryo until the four- to eight-cell stage; development, which executes wiring rules; and decades of learning from an environment. We therefore propose that the genome is best modelled as a \emph{decoder prompt}, a short program run by a pre-existing decoder in a rich environment, not as a \emph{checkpoint}. We also work through energy (a 20\,W brain against 700\,W per GPU; training Llama~3.1 405B used about 6{,}000 times the energy a brain uses in 20 years), discuss why neither biology nor culture-free scaling is \q{unlimited}, and list cheap, falsifiable experiments that follow from the framing.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+A recurring intuition in conversations about artificial intelligence (AI) is that a sperm cell is \q{compressed intelligence}: half a genome that, once unpacked, yields a human mind. The intuition has a respectable ancestor. \citet{zador2019} argued that most animal behaviour is not learned from scratch but encoded in the genome, and that because the wiring diagram of a large brain is far too complex to be specified in the genome, it must pass through a \q{genomic bottleneck}. \citet{shuvaev2024} turned that argument into an algorithm, compressing the weights of artificial networks through a small \q{genomic network} by several orders of magnitude while keeping much of their performance.
+
+This paper asks a narrower question: \emph{what kind of object is the seed?} In machine learning there are at least three things one might call the seed of a model: (i) the \emph{checkpoint}, a file of weights that fully determines behaviour once loaded into a fixed runtime; (ii) a \emph{generative code}, such as the input to a hypernetwork~\citep{ha2017} or an indirect encoding~\citep{stanley2009}, that a decoder expands into weights; and (iii) a \emph{prompt}, a short input that a large pre-existing model turns into behaviour. A random-number seed is a fourth, degenerate case: it carries a few dozen bits and all of the resulting model's content comes from training data. These objects differ in how much of the final system they carry and in how much they rely on a decoder and an environment.
+
+Our claim is that the genome resembles (ii) and (iii), not (i). We support it quantitatively, with every number computed from cited inputs or measured by us, and we label our opinions explicitly. Our contributions are:
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item An information budget that places the human genome, the adult neocortex and current LLM checkpoints on one scale (\cref{tab:budget,fig:ladder}), including the size of the seed-to-brain gap ($10^{6}$ to $1.2\times10^{7}$) and a crossover with a small animal, \emph{C.~elegans}, whose genome has a 2{,}222-fold surplus over its wiring matrix (\cref{sec:budget}).
+  \item A conversion of LLM checkpoints into \q{genome units} (\cref{tab:models}): a raw genome holds as many bits as a 382M-parameter 16-bit model, and its constrained part as many as a 31M-parameter model.
+  \item Two small, reproducible measurements: the lossless compressibility of human chromosome~21 and of a trained network's weights, against a noise control (\cref{tab:measured,fig:measured}).
+  \item A decoder-prompt framing that accounts for the half-archive problem (the egg supplies the bootloader), development as decoding, learning as the main source of synaptic information, and energy and cultural limits on scaling (\cref{sec:decoder,sec:limits}), with testable predictions (\cref{sec:predictions}).
+\end{enumerate}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{social/architecture_diagram.pdf}
+  \caption{The decoder-prompt view. In both biology and AI a small seed becomes a large system only through a bootloader, a decoder and an environment. Numbers in the bottom band are computed in \cref{sec:budget} from cited inputs.}
+  \label{fig:arch}
+\end{figure}
+
+\section{Background and related work}\label{sec:related}
+\paragraph{The genomic bottleneck.} \citet{zador2019} noted that the human genome has about $3\times10^{9}$ nucleotides, so it can encode no more than about 1\,GB, while specifying $10^{14}$ connections at about 37 bits each would take $3.7\times10^{15}$ bits, at least six orders of magnitude more. \citet{shuvaev2024} estimate that the human cortex would need about five to six orders of magnitude more information than the genome holds if every connection were explicit, and show that a small worm is the opposite case: the \emph{C.~elegans} genome (about $10^{8}$ bases, up to $2\times10^{8}$ bits) dwarfs a dense $302^{2}$ connection matrix (at most $9\times10^{4}$ bits). Long before these estimates, \citet{sperry1963} proposed that axons find their targets through chemical affinities, that is, through rules rather than a lookup table.
+\paragraph{Indirect encodings and generators of weights.} HyperNEAT evolves compositional pattern-producing networks that paint connectivity patterns with symmetries and repeated motifs and can be queried at any resolution~\citep{stanley2009}. Hypernetworks generate the weights of a main network from a smaller one~\citep{ha2017}. Weight-agnostic networks show that architecture alone can encode useful behaviour~\citep{gaier2019}. Implicit neural representations store signals as the weights of small coordinate networks~\citep{sitzmann2020}.
+\paragraph{Compression and capacity of trained networks.} Pruning, trained quantisation and Huffman coding reduced AlexNet 35-fold and VGG-16 49-fold without accuracy loss~\citep{han2016}; sparse \q{winning tickets} under 10--20\% of the original size train to similar accuracy~\citep{frankle2019}; post-training quantisation to 3--4 bits~\citep{frantar2023} and 4-bit fine-tuning~\citep{dettmers2023} are now routine. Fine-tuning has a low intrinsic dimension: optimising 200 randomly projected parameters reaches 90\% of full fine-tuning performance on one task for RoBERTa~\citep{li2018intrinsic,aghajanyan2021}. Controlled studies put LLM knowledge capacity at 2 bits per parameter~\citep{allenzhu2024} and total memorisation capacity at about 3.6 bits per parameter for GPT-style models~\citep{morris2025}. Language models are also strong general compressors~\citep{deletang2024}, a reminder that prediction and compression are two views of the same quantity~\citep{shannon1948,rissanen1978}.
+\paragraph{Scaling.} Loss falls predictably with parameters, data and compute~\citep{kaplan2020}, and compute-optimal training scales parameters and tokens together~\citep{hoffmann2022}. Training energy and carbon have been estimated for several large models~\citep{strubell2019,patterson2021}.
+
+\section{Framework: three kinds of seed}\label{sec:framework}
+Let $A$ be an adult system (a brain or a trained model) and $L(\cdot)$ a description length in bits~\citep{rissanen1978}. Any developmental or training process gives an upper bound
+\begin{equation}
+L(A) \;\lesssim\; L(\text{seed}) + L(\text{decoder}) + L(\text{environment}) ,
+\label{eq:budget}
+\end{equation}
+where the decoder is everything that runs the seed (for biology, the egg's machinery and the physics and chemistry of development; for AI, the runtime, architecture and optimiser) and the environment is everything the system learns from. We call the ratio $U = L(A)/L(\text{seed})$ the \emph{unfolding ratio}. A \emph{checkpoint} is a seed with $U \approx 1$ given a fixed, small decoder and no environment. A \emph{decoder prompt} is a seed with $U \gg 1$ whose decoder or environment carries most of the information in $A$. \Cref{eq:budget} is a bookkeeping inequality, not a theorem about brains; its use is that once $L(A)$ and $L(\text{seed})$ are estimated, the remainder must come from the other two terms.
+
+\position{We read \q{compressed intelligence} as the claim that $U\approx1$ for the genome, i.e.\ that the genome is a losslessly compressed checkpoint of the brain. The numbers below rule this out by about six orders of magnitude. The weaker claim, that the genome is a short program that, run in the right decoder and environment, reliably produces a brain with strong innate priors, is the one we defend.}
+
+\section{The information budget}\label{sec:budget}
+\paragraph{The seed.} The telomere-to-telomere assembly T2T-CHM13 is a 3.055 billion base-pair haploid human genome~\citep{nurk2022}. At two bits per base this is $6.11\times10^{9}$ bits (764\,MB), an upper bound on what one gamete's nuclear DNA can carry. Real DNA is somewhat compressible: a reference-free compressor reduces a $\sim$3\,GB human genome to about 580\,MB~\citep{silva2020}, and our own measurement on chromosome~21 gives 1.70 bits per base (\cref{sec:measure}). Only part of the sequence is functional in the sense of being under selection: an estimated 8.2\% (7.1--9.2\%)~\citep{rands2014}, or $5.0\times10^{8}$ bits (63\,MB; 54--70\,MB). The difference between two people is far smaller again; referential compression stores a personal genome in about 4\,MB~\citep{christley2009}. The brain does not draw on only a small share of this budget: 84\% of the 29{,}412 transcripts measured in the Allen Human Brain Atlas were expressed in at least one brain structure~\citep{hawrylycz2012}, so most genes the brain uses are shared with other tissues rather than reserved for it.
+
+\paragraph{The result.} The adult male human brain has $86.1\pm8.1$ billion neurons~\citep{azevedo2009}, and the neocortex alone holds about $0.15\times10^{15}$ synapses~\citep{pakkenberg2003}. Naming the target of each synapse takes $\log_2(8.61\times10^{10}) = 36.3$ bits, so an explicit neocortical wiring list needs $5.45\times10^{15}$ bits (681\,TB). Hippocampal synapses show at least 26 distinguishable strengths, or 4.7 bits each~\citep{bartol2015}; applying that figure to every neocortical synapse adds $7.05\times10^{14}$ bits (88\,TB). The total, $6.15\times10^{15}$ bits (about 770\,TB), is consistent with Zador's $3.7\times10^{15}$-bit estimate for $10^{14}$ synapses~\citep{zador2019}.
+
+\paragraph{The gap.} Dividing, the explicit description of the neocortex is $1.0\times10^{6}$ times the raw haploid genome and $1.2\times10^{7}$ times its constrained part (\cref{tab:budget}). Even if only the 84\% of the genome's capacity matching the brain-expressed share were set aside, the factor would be $1.2\times10^{6}$. By contrast, the worm's genome exceeds its wiring matrix by a factor of 2{,}222~\citep{shuvaev2024}. Somewhere between a 302-neuron nervous system and a mammalian one, biology crosses from genome-as-lookup-table to genome-as-program; \citet{zador2019} makes the same qualitative point.
+
+\input{table_budget.tex}
+
+\paragraph{Checkpoints in genome units.} At 16 bits per weight, one raw genome holds as many bits as a 382M-parameter model, and the constrained genome as many as a 31M-parameter model (\cref{tab:models}). Pythia-70M~\citep{pythia70m}, which we measure below, is 0.18 raw genomes. Llama~2 7B~\citep{touvron2023} is 18 genomes, GPT-3~\citep{brown2020} 458, Llama~3.1 405B~\citep{dubey2024} 1{,}061 and DeepSeek-V3 (671B total parameters, 37B active per token)~\citep{deepseek2024} 1{,}757. If we credit models only with the 2 bits per parameter of retrievable knowledge measured by \citet{allenzhu2024}, a 7B model already holds 2.3 raw genomes of knowledge and Llama~3.1 405B holds 133. On this axis current LLMs are not small seeds at all: they sit between the genome and the brain, about three orders of magnitude above the first and three to four below the second (\cref{fig:ladder}).
+
+\input{table_models.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig2_bits_ladder.pdf}
+  \caption{Information ladder ($\log_{10}$ bits). Dashed line: the raw haploid human genome. Blue bars are human genome quantities; orange bars are what an explicit neocortex description would need; LLM checkpoints (yellow) sit between them. Worm values from \citet{shuvaev2024}; all others computed in \cref{sec:budget}.}
+  \label{fig:ladder}
+\end{figure}
+
+\section{Two cheap measurements}\label{sec:measure}
+\paragraph{Setup.} Both measurements run on an ordinary laptop-class machine in a few minutes, and the scripts are included in the paper folder. (1) \emph{DNA.} We downloaded hg38 chromosome~21 from the UCSC Genome Browser~\citep{ucschg38}, removed N runs (14.2\% of the 46.7M positions) and kept 40.1M bases; 51.7\% of them are soft-masked as repeats. We compressed the uppercase A/C/G/T string with gzip, bzip2 and xz at maximum settings and fitted order-$k$ Markov models with add-$\frac12$ smoothing on the first half, scoring the second half. (2) \emph{Weights.} We downloaded Pythia-70M (70.4M parameters, stored as 16-bit floats)~\citep{pythia70m}, drew 64 evenly spaced blocks of 65{,}536 consecutive parameters (4.19M in total) and compressed them with xz; as a control we compressed Gaussian noise with the same standard deviation in the same format. For scale we also report the entropy of per-tensor 4-bit absmax codes, which is lossy.
+
+\paragraph{Results.} (\cref{tab:measured,fig:measured}.) The best lossless rate for DNA was xz at 1.70 bits per base, 85\% of the two-bit code; gzip and bzip2 on the ASCII string did not beat two bits, and held-out Markov models bottomed out at 1.89 bits per base at $k=8$ before over-fitting. Extrapolated to the whole genome, the xz rate gives 648\,MB, close to the 580\,MB of a specialised compressor~\citep{silva2020}. The trained weights compressed to 86.4\% of their 16-bit size, only 2.8 percentage points better than matched Gaussian noise (89.2\%). The 4-bit code entropy, 2.50 bits per parameter, falls inside the 2 to 3.6 bits per parameter capacity range in the literature~\citep{allenzhu2024,morris2025}; we read this as a coincidence of scale, not a measurement of capacity, but it is consistent with much of a 16-bit file being precision rather than content.
+\paragraph{Reading.} Neither seed is a bloated archive waiting to be unzipped. To generic tools, DNA is about as incompressible as trained weights. The six orders of magnitude between genome and brain therefore cannot be recovered by better compression of the genome; they have to come from the other two terms of \cref{eq:budget}.
+
+\input{table_measured.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig3_measured.pdf}
+  \caption{Measurements on this machine. (a) Held-out cross-entropy of order-$k$ Markov models on human chromosome~21 against the two-bit baseline and xz. (b) Lossless xz size as a share of the dense code for DNA (2 bits per base), trained 16-bit weights and matched Gaussian noise; the last bar is the lossy 4-bit code entropy as a share of 16 bits.}
+  \label{fig:measured}
+\end{figure}
+
+\section{Where the missing bits come from: the decoder}\label{sec:decoder}
+\paragraph{Half an archive, and not the half that boots.} A sperm cell carries one haploid nuclear genome. The egg supplies the cytoplasm, the 16{,}569-base-pair mitochondrial genome~\citep{anderson1981} and a stock of maternal RNAs and proteins. In every animal studied, early development is run by these maternal products before control passes to the zygote's own genome, the maternal-to-zygotic transition~\citep{tadros2009}; in humans, dependence on embryonic transcription first appears between the four- and eight-cell stages~\citep{braude1988}. In software terms the sperm delivers a program to a machine that is already running. A checkpoint is loaded into a runtime that exists independently of it; a genome is executed by a runtime that a previous generation built.
+\paragraph{Development executes rules, not a table.} The chemoaffinity hypothesis~\citep{sperry1963} and the genomic-bottleneck results~\citep{shuvaev2024} both describe a genome that specifies how to wire, not what is wired to what. This is the regime of indirect encodings~\citep{stanley2009} and hypernetworks~\citep{ha2017}: a small generator emits a large, structured weight pattern, and the structure (symmetry, repetition, locality) is where the compression lives.
+\paragraph{The environment writes most of the synapses.} Development overproduces and then prunes. Synaptic density in human frontal cortex is constant through adult life (ages 16 to 72) at a mean of $11.05\times10^{8}$ synapses per cubic millimetre~\citep{huttenlocher1979}, and dendritic spine density in prefrontal cortex exceeds adult values two- to threefold in childhood, with elimination continuing through the third decade of life~\citep{petanjek2011}. Heritability of intelligence rises from about 20\% in infancy to perhaps 80\% in later adulthood~\citep{plomin2015}; this concerns differences between people, not the source of the bits, but it reminds us that genetic influence acts through a long developmental and environmental process.
+
+\position{The closest AI analogue to a genome is not a model's weights but the combination of an architecture, an initialisation scheme and a learning rule: a short program that, given data, reliably produces a capable network. Calling it \q{compressed intelligence} credits the seed with information that the decoder and the environment supply.}
+
+\section{Why neither seed scales without limit}\label{sec:limits}
+\paragraph{Energy.} The brain runs on about 20\,W, of which grey-matter computation and communication take about 3\,W~\citep{balasubramanian2021}; one H100-class GPU is rated at 700\,W~\citep{llama31card}, 35 times more. Over 20 years a 20\,W brain uses 3.5\,MWh. Llama~3.1 405B used 30.84M GPU-hours at 700\,W per device~\citep{llama31card}, or 21.6\,GWh by that figure: about 6{,}157 times the 20-year brain budget, or 123{,}000 brain-years (\cref{tab:energy}). Biological signalling is itself costly: about $10^{4}$ ATP molecules per bit at a chemical synapse, several orders of magnitude above the thermodynamic minimum~\citep{laughlin1998}, with action potentials and postsynaptic glutamate effects predicted to take 47\% and 34\% of grey-matter signalling energy~\citep{attwell2001}.
+\paragraph{Metabolic ceilings on brains.} The human brain is a scaled-up primate brain in its cellular composition and metabolic cost~\citep{herculano2009,herculano2012}. The hours available for feeding and the caloric yield of raw food impose a trade-off between body size and neuron number~\citep{fonseca2012}, and larger relative brain size must be paid for by higher energy turnover or less energy for digestion, locomotion or reproduction~\citep{aiello1995,isler2009}. Bigger brains are not a free parameter that evolution can turn up.
+\paragraph{Genes do not climb monotonically.} Sexual reproduction recombines and mutates; selection acts on whole organisms with many competing demands. Neither process guarantees that each generation's gametes carry a \q{denser} intelligence. (We state this as background; we did not quantify it.)
+\paragraph{Culture as external memory.} Humans now occupy a wider range than any other terrestrial species, an expansion that \citet{boyd2011} attribute to cumulative cultural learning. In \cref{eq:budget} culture is part of the environment term, and it is the only term that has grown quickly over historical time. LLMs make the point concrete: they are trained on cultural artefacts (about 15 trillion tokens for Llama~3.1~\citep{llama31card}), and once they pass a few billion parameters their weights hold more retrievable knowledge than the raw genome holds bits (\cref{tab:models}).
+
+\input{table_energy.tex}
+
+\position{Most of the \q{unlimited} scaling people attribute to biology is cultural, and most of the capability of current LLMs is distilled culture. On this view the interesting scaling question for AI is not how small the seed can be, but how cheaply a decoder can turn external memory into competence, which is where the 35-fold power gap and the 6{,}000-fold training-energy gap matter.}
+
+\section{Predictions and cheap experiments}\label{sec:predictions}
+The framing makes claims that can fail. Each item below can be run on a laptop or through public APIs.
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item \textbf{Generator size versus task complexity.} If innate structure lives in rules, the smallest hypernetwork that recovers most of a trained network's accuracy should grow much more slowly than the network itself, and the ratio should change with task complexity, as \citet{shuvaev2024} observed for transfer. Prediction (untested): on MNIST-scale tasks, generators under 1\% of the target size recover over 90\% of accuracy; on harder tasks the curve bends.
+  \item \textbf{Bootloader ablation in silico.} Training the same small model from a seed with and without a pretrained component (the analogue of maternal machinery) should show that the seed alone is not sufficient, measured as steps to a target loss.
+  \item \textbf{Compressibility tracks function.} The constrained fraction of the genome should compress worse than repeats. Using public annotation tracks, compress constrained and soft-masked regions of one chromosome separately.
+  \item \textbf{Knowledge bits versus genome bits.} Using the 2 to 3.6 bits-per-parameter capacity estimates, the smallest open model whose factual recall exceeds a fixed benchmark should hold more knowledge bits than one genome. This can be checked with small open models through an API.
+\end{enumerate}
+
+\section{Limitations}\label{sec:limitations}
+This is a position paper with back-of-envelope estimates. (i) Information measures are upper bounds on storage, not measures of meaning; bits in a wiring list and bits in DNA are not equally useful. (ii) The 4.7 bits per synapse comes from rat hippocampus~\citep{bartol2015} and we apply it to human neocortex; synapse counts are for the neocortex only~\citep{pakkenberg2003}, so the brain total is an underestimate. (iii) Our DNA measurement uses one chromosome, which is not representative (over half of its bases are soft-masked repeats), and general-purpose compressors; specialised tools do better~\citep{silva2020}. (iv) The weight measurement uses one small model and a 6\% sample of its parameters. (v) GPU energy uses the per-device peak figure in the source and is not a metered total. (vi) Epigenetic marks and sperm-borne RNAs are not counted in the seed; they would add little to the bit count but could matter biologically. (vii) The decoder-prompt label is an analogy chosen for AI readers; we do not claim that development works like a transformer.
+
+\section{Conclusion}\label{sec:conclusion}
+A genome is small, holding as many bits as a 382M-parameter 16-bit model, and to generic tools it is not much more compressible than trained weights. A brain's explicit description is about six orders of magnitude larger. The difference is supplied by a decoder the gamete does not carry (the egg, then development) and by an environment it cannot carry (learning and culture). That is what a prompt looks like, not a checkpoint. For AI, the framing suggests looking harder at compact generators of structure, at the cost of the decoder, and at culture-scale data as the real store of capability.
+
+\section*{Broader impact and ethics}
+The paper uses only public data and published estimates. Analogies between people and machines can be misused, for example to suggest that a person's worth lies in their genome; our argument points the other way, towards development, learning and culture. No human subjects were involved.
+
+\section*{Reproducibility}
+Every number in the text is computed by \texttt{code/analyze.py} from cited constants and from \texttt{results/exp1\_dna.json} and \texttt{results/exp2\_weights.json}, which are produced by \texttt{code/exp1\_dna\_compressibility.py} and \texttt{code/exp2\_weight\_compressibility.py}. Citations were checked against arXiv, Crossref and PubMed.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

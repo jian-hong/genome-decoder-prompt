@@ -1,0 +1,10 @@
+Quantity,Bits,Bytes,Source
+"Haploid genome, 2 bits per base",6.11e9,764 MB,[nurk2022]
+"Genome, xz on chr21 rate (measured)",5.18e9,648 MB,this work
+"Genome, reference-free compressor",4.64e9,580 MB,[silva2020]
+Genome under selection (8.2%),5.01e8,63 MB,[rands2014]
+One person vs reference genome,3.20e7,4 MB,[christley2009]
+Neocortex wiring list (36.3 bits per synapse),5.45e15,681.1 TB,"[azevedo2009,pakkenberg2003]"
+Neocortex synaptic strengths (4.7 bits each),7.05e14,88.1 TB,[bartol2015]
+"Llama 3.1 405B checkpoint, 16-bit",6.48e12,810.0 GB,[dubey2024]
+Llama 3.1 405B knowledge at 2 bits/param,8.10e11,101.2 GB,[allenzhu2024]

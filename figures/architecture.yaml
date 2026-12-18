@@ -1,0 +1,46 @@
+# Conceptual figure for the genome paper. Build:
+#   /workspace/content/_harness/bin/cgh arch figures/architecture.yaml --out figures/social/architecture_diagram
+# Every number is from results/summary.json (computed from cited inputs).
+badge: Position paper · information budget
+title: "The genome is a decoder prompt, not a checkpoint"
+subtitle: "Biology (top of each column) and AI (bottom) both grow a large system from a small seed. Only the decoder and the environment make up the gap."
+size: 1800xauto
+footer: "All numbers are computed in the paper from cited inputs. Drafts only."
+author: "Jian Hong (Gerald) Oo · AI Engineer, Ascend AI FAE, Huawei International"
+band:
+  - {value: "764 MB", label: "haploid human genome at 2 bits per base"}
+  - {value: "63 MB", label: "the part under selection (8.2%)"}
+  - {value: "~770 TB", label: "to list neocortex wiring + synapse strengths"}
+  - {value: "10⁶×", label: "gap: brain description / raw genome"}
+stages:
+  - title: Seed
+    icon: dna
+    nodes:
+      - {tag: biology, title: "Half a genome per gamete", detail: "sperm adds 3.06 Gbp of instructions, no memories or skills"}
+      - {tag: AI, title: "Hypernetwork code or prompt", detail: "a small generator or a prompt, not the weights themselves"}
+  - title: Bootloader
+    icon: egg
+    nodes:
+      - {tag: biology, title: "The egg's machinery", detail: "maternal RNA, proteins and mitochondria run the embryo until the 4 to 8 cell stage"}
+      - {tag: AI, title: "Runtime and architecture", detail: "framework, kernels and hardware that execute the decoder"}
+  - title: Decoder
+    icon: git-branch
+    nodes:
+      - {tag: biology, title: "Development as decoding", detail: "wiring rules, gradients and cell signalling unfold the seed into a brain"}
+      - {tag: AI, title: "Generator network", detail: "a g-network expands a compact code into full weight matrices"}
+  - title: Environment
+    icon: globe
+    nodes:
+      - {tag: biology, title: "Learning and pruning", detail: "years of sensory input, language and school shape the synapses"}
+      - {tag: AI, title: "Training data and compute", detail: "Llama 3.1 used about 15T tokens and 39.3M GPU hours"}
+  - title: Result
+    icon: brain
+    nodes:
+      - {tag: biology, title: "Adult brain", detail: "86.1B neurons, about 1.5 × 10¹⁴ neocortical synapses, 20 W"}
+      - {tag: AI, title: "Trained checkpoint", detail: "405B parameters is 810 GB at 16 bits"}
+  - title: Limits
+    icon: gauge
+    highlight: true
+    nodes:
+      - {tag: energy, title: "Metabolic ceiling", detail: "brain 20 W; one H100 is 700 W, 35 times more"}
+      - {tag: culture, title: "External memory scales", detail: "writing, code and institutions carry what genes cannot"}

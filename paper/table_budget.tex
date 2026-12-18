@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Information budget of the biological and artificial seeds and of what they become. Bits and bytes are computed in this work from the cited inputs.}
+\label{tab:budget}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Quantity} & \textbf{Bits} & \textbf{Bytes} & \textbf{Source} \\
+\midrule
+Haploid genome, 2 bits per base & $6.11\times10^{9}$ & 764 MB & \citep{nurk2022} \\
+Genome, xz on chr21 rate (measured) & $5.18\times10^{9}$ & 648 MB & this work \\
+Genome, reference-free compressor & $4.64\times10^{9}$ & 580 MB & \citep{silva2020} \\
+Genome under selection (8.2\%) & $5.01\times10^{8}$ & 63 MB & \citep{rands2014} \\
+One person vs reference genome & $3.20\times10^{7}$ & 4 MB & \citep{christley2009} \\
+Neocortex wiring list (36.3 bits per synapse) & $5.45\times10^{15}$ & 681.1 TB & \citep{azevedo2009,pakkenberg2003} \\
+Neocortex synaptic strengths (4.7 bits each) & $7.05\times10^{14}$ & 88.1 TB & \citep{bartol2015} \\
+Llama 3.1 405B checkpoint, 16-bit & $6.48\times10^{12}$ & 810.0 GB & \citep{dubey2024} \\
+Llama 3.1 405B knowledge at 2 bits/param & $8.10\times10^{11}$ & 101.2 GB & \citep{allenzhu2024} \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,32 @@
+{
+ "source": "https://huggingface.co/EleutherAI/pythia-70m/resolve/main/model.safetensors",
+ "file_bytes": 166029852,
+ "dtypes": [
+  "F16",
+  "U8"
+ ],
+ "n_params": 70426672,
+ "skipped_non_float_tensors": 6,
+ "compressed_sample_params": 4194304,
+ "trained_fp32": {
+  "bytes": 16777216,
+  "zlib9": 0.5578,
+  "xz6": 0.4444
+ },
+ "trained_fp16": {
+  "bytes": 8388608,
+  "zlib9": 0.8984,
+  "xz6": 0.8635
+ },
+ "trained_bf16": {
+  "bytes": 8388608,
+  "zlib9": 0.7707,
+  "xz6": 0.6774
+ },
+ "random_fp16": {
+  "bytes": 8388608,
+  "zlib9": 0.9223,
+  "xz6": 0.8925
+ },
+ "int4_code_entropy_bits_per_param": 2.4974
+}

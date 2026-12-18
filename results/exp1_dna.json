@@ -1,0 +1,23 @@
+{
+ "source": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr21.fa.gz",
+ "total_len": 46709983,
+ "acgt_len": 40088619,
+ "n_fraction": 0.1418,
+ "softmasked_repeat_fraction_of_acgt": 0.5168,
+ "gzip9_bpb": 2.0578,
+ "bzip2_9_bpb": 1.9726,
+ "xz9e_bpb": 1.697,
+ "markov_crossentropy_bpb_test_half": {
+  "0": 1.9998,
+  "1": 1.9561,
+  "2": 1.9439,
+  "4": 1.9368,
+  "6": 1.9253,
+  "8": 1.8907,
+  "10": 1.9145,
+  "11": 1.9601,
+  "12": 1.9336
+ },
+ "best_markov_k": 8,
+ "seconds": 148.0
+}

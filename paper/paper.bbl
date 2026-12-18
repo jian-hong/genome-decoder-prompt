@@ -1,0 +1,379 @@
+\begin{thebibliography}{52}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aghajanyan et~al.(2020)Aghajanyan, Zettlemoyer, and
+  Gupta]{aghajanyan2021}
+Armen Aghajanyan, Luke Zettlemoyer, and Sonal Gupta.
+\newblock {Intrinsic Dimensionality Explains the Effectiveness of Language
+  Model Fine-Tuning}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2012.13255}.
+
+\bibitem[Aiello and Wheeler(1995)]{aiello1995}
+Leslie~C. Aiello and Peter Wheeler.
+\newblock {The Expensive-Tissue Hypothesis: The Brain and the Digestive System
+  in Human and Primate Evolution}.
+\newblock \emph{Current Anthropology}, 36:\penalty0 199--221, 1995.
+\newblock \doi{10.1086/204350}.
+
+\bibitem[Allen-Zhu and Li(2024)]{allenzhu2024}
+Zeyuan Allen-Zhu and Yuanzhi Li.
+\newblock {Physics of Language Models: Part 3.3, Knowledge Capacity Scaling
+  Laws}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.05405}.
+
+\bibitem[Anderson et~al.(1981)Anderson, Bankier, Barrell, de~Bruijn, Coulson,
+  Drouin, Eperon, Nierlich, Roe, Sanger, et~al.]{anderson1981}
+S.~Anderson, A.~T. Bankier, B.~G. Barrell, M.~H.~L. de~Bruijn, A.~R. Coulson,
+  J.~Drouin, I.~C. Eperon, D.~P. Nierlich, B.~A. Roe, F.~Sanger, et~al.
+\newblock {Sequence and organization of the human mitochondrial genome}.
+\newblock \emph{Nature}, 290:\penalty0 457--465, 1981.
+\newblock \doi{10.1038/290457a0}.
+
+\bibitem[Attwell and Laughlin(2001)]{attwell2001}
+David Attwell and Simon~B. Laughlin.
+\newblock {An Energy Budget for Signaling in the Grey Matter of the Brain}.
+\newblock \emph{Journal of Cerebral Blood Flow \\& Metabolism}, 21:\penalty0
+  1133--1145, 2001.
+\newblock \doi{10.1097/00004647-200110000-00001}.
+
+\bibitem[Azevedo et~al.(2009)Azevedo, Carvalho, Grinberg, Farfel, Ferretti,
+  Leite, Filho, Lent, and Herculano‐Houzel]{azevedo2009}
+Frederico~A.C. Azevedo, Ludmila~R.B. Carvalho, Lea~T. Grinberg, José~Marcelo
+  Farfel, Renata~E.L. Ferretti, Renata~E.P. Leite, Wilson~Jacob Filho, Roberto
+  Lent, and Suzana Herculano‐Houzel.
+\newblock {Equal numbers of neuronal and nonneuronal cells make the human brain
+  an isometrically scaled‐up primate brain}.
+\newblock \emph{Journal of Comparative Neurology}, 513:\penalty0 532--541,
+  2009.
+\newblock \doi{10.1002/cne.21974}.
+
+\bibitem[Balasubramanian(2021)]{balasubramanian2021}
+Vijay Balasubramanian.
+\newblock {Brain power}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 118:\penalty0
+  e2107022118, 2021.
+\newblock \doi{10.1073/pnas.2107022118}.
+
+\bibitem[Bartol et~al.(2015)Bartol, Bromer, Kinney, Chirillo, Bourne, Harris,
+  and Sejnowski]{bartol2015}
+Thomas~M Bartol, Cailey Bromer, Justin Kinney, Michael~A Chirillo, Jennifer~N
+  Bourne, Kristen~M Harris, and Terrence~J Sejnowski.
+\newblock {Nanoconnectomic upper bound on the variability of synaptic
+  plasticity}.
+\newblock \emph{eLife}, 4:\penalty0 e10778, 2015.
+\newblock \doi{10.7554/elife.10778}.
+
+\bibitem[Boyd et~al.(2011)Boyd, Richerson, and Henrich]{boyd2011}
+Robert Boyd, Peter~J. Richerson, and Joseph Henrich.
+\newblock {The cultural niche: Why social learning is essential for human
+  adaptation}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 108:\penalty0
+  10918--10925, 2011.
+\newblock \doi{10.1073/pnas.1100290108}.
+
+\bibitem[Braude et~al.(1988)Braude, Bolton, and Moore]{braude1988}
+Peter Braude, Virginia Bolton, and Stephen Moore.
+\newblock {Human gene expression first occurs between the four- and eight-cell
+  stages of preimplantation development}.
+\newblock \emph{Nature}, 332:\penalty0 459--461, 1988.
+\newblock \doi{10.1038/332459a0}.
+
+\bibitem[Brown et~al.(2020)Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal,
+  Neelakantan, Shyam, Sastry, Askell, Agarwal, Herbert-Voss, et~al.]{brown2020}
+Tom~B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan,
+  Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda
+  Askell, Sandhini Agarwal, Ariel Herbert-Voss, et~al.
+\newblock {Language Models are Few-Shot Learners}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2005.14165}.
+
+\bibitem[Christley et~al.(2008)Christley, Lu, Li, and Xie]{christley2009}
+Scott Christley, Yiming Lu, Chen Li, and Xiaohui Xie.
+\newblock {Human genomes as email attachments}.
+\newblock \emph{Bioinformatics}, 25:\penalty0 274--275, 2008.
+\newblock \doi{10.1093/bioinformatics/btn582}.
+
+\bibitem[DeepSeek-AI et~al.(2024)DeepSeek-AI, Liu, Feng, Xue, Wang, Wu, Lu,
+  Zhao, Deng, Zhang, Ruan, Dai, et~al.]{deepseek2024}
+DeepSeek-AI, Aixin Liu, Bei Feng, Bing Xue, Bingxuan Wang, Bochao Wu, Chengda
+  Lu, Chenggang Zhao, Chengqi Deng, Chenyu Zhang, Chong Ruan, Damai Dai, et~al.
+\newblock {DeepSeek-V3 Technical Report}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.19437}.
+
+\bibitem[Delétang et~al.(2023)Delétang, Ruoss, Duquenne, Catt, Genewein,
+  Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, and
+  Veness]{deletang2024}
+Grégoire Delétang, Anian Ruoss, Paul-Ambroise Duquenne, Elliot Catt, Tim
+  Genewein, Christopher Mattern, Jordi Grau-Moya, Li~Kevin Wenliang, Matthew
+  Aitchison, Laurent Orseau, Marcus Hutter, and Joel Veness.
+\newblock {Language Modeling Is Compression}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2309.10668}.
+
+\bibitem[Dettmers et~al.(2023)Dettmers, Pagnoni, Holtzman, and
+  Zettlemoyer]{dettmers2023}
+Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer.
+\newblock {QLoRA: Efficient Finetuning of Quantized LLMs}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2305.14314}.
+
+\bibitem[{EleutherAI}(2023)]{pythia70m}
+{EleutherAI}.
+\newblock {EleutherAI/pythia-70m model weights (model.safetensors)}.
+\newblock \url{https://huggingface.co/EleutherAI/pythia-70m}, 2023.
+\newblock Accessed 17 December 2026.
+
+\bibitem[Fonseca-Azevedo and Herculano-Houzel(2012)]{fonseca2012}
+Karina Fonseca-Azevedo and Suzana Herculano-Houzel.
+\newblock {Metabolic constraint imposes tradeoff between body size and number
+  of brain neurons in human evolution}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 109:\penalty0
+  18571--18576, 2012.
+\newblock \doi{10.1073/pnas.1206390109}.
+
+\bibitem[Frankle and Carbin(2018)]{frankle2019}
+Jonathan Frankle and Michael Carbin.
+\newblock {The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural
+  Networks}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1803.03635}.
+
+\bibitem[Frantar et~al.(2022)Frantar, Ashkboos, Hoefler, and
+  Alistarh]{frantar2023}
+Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh.
+\newblock {GPTQ: Accurate Post-Training Quantization for Generative Pre-trained
+  Transformers}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2210.17323}.
+
+\bibitem[Gaier and Ha(2019)]{gaier2019}
+Adam Gaier and David Ha.
+\newblock {Weight Agnostic Neural Networks}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1906.04358}.
+
+\bibitem[Grattafiori et~al.(2024)Grattafiori, Dubey, Jauhri, Pandey, Kadian,
+  Al-Dahle, Letman, Mathur, Schelten, Vaughan, Yang, Fan, et~al.]{dubey2024}
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek
+  Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Alex
+  Vaughan, Amy Yang, Angela Fan, et~al.
+\newblock {The Llama 3 Herd of Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2407.21783}.
+
+\bibitem[Ha et~al.(2016)Ha, Dai, and Le]{ha2017}
+David Ha, Andrew Dai, and Quoc~V. Le.
+\newblock {HyperNetworks}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1609.09106}.
+
+\bibitem[Han et~al.(2015)Han, Mao, and Dally]{han2016}
+Song Han, Huizi Mao, and William~J. Dally.
+\newblock {Deep Compression: Compressing Deep Neural Networks with Pruning,
+  Trained Quantization and Huffman Coding}, 2015.
+\newblock URL \url{https://arxiv.org/abs/1510.00149}.
+
+\bibitem[Hawrylycz et~al.(2012)Hawrylycz, Lein, Guillozet-Bongaarts, Shen, Ng,
+  Miller, van~de Lagemaat, Smith, Ebbert, Riley, et~al.]{hawrylycz2012}
+Michael~J. Hawrylycz, Ed~S. Lein, Angela~L. Guillozet-Bongaarts, Elaine~H.
+  Shen, Lydia Ng, Jeremy~A. Miller, Louie~N. van~de Lagemaat, Kimberly~A.
+  Smith, Amanda Ebbert, Zackery~L. Riley, et~al.
+\newblock {An anatomically comprehensive atlas of the adult human brain
+  transcriptome}.
+\newblock \emph{Nature}, 489:\penalty0 391--399, 2012.
+\newblock \doi{10.1038/nature11405}.
+
+\bibitem[Herculano-Houzel(2009)]{herculano2009}
+Suzana Herculano-Houzel.
+\newblock {The human brain in numbers: a linearly scaled-up primate brain}.
+\newblock \emph{Frontiers in Human Neuroscience}, 3, 2009.
+\newblock \doi{10.3389/neuro.09.031.2009}.
+
+\bibitem[Herculano-Houzel(2012)]{herculano2012}
+Suzana Herculano-Houzel.
+\newblock {The remarkable, yet not extraordinary, human brain as a scaled-up
+  primate brain and its associated cost}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 109:\penalty0
+  10661--10668, 2012.
+\newblock \doi{10.1073/pnas.1201895109}.
+
+\bibitem[Hoffmann et~al.(2022)Hoffmann, Borgeaud, Mensch, Buchatskaya, Cai,
+  Rutherford, de~Las~Casas, Hendricks, Welbl, Clark, Hennigan, Noland,
+  et~al.]{hoffmann2022}
+Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor
+  Cai, Eliza Rutherford, Diego de~Las~Casas, Lisa~Anne Hendricks, Johannes
+  Welbl, Aidan Clark, Tom Hennigan, Eric Noland, et~al.
+\newblock {Training Compute-Optimal Large Language Models}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2203.15556}.
+
+\bibitem[Isler and van Schaik(2009)]{isler2009}
+Karin Isler and Carel~P. van Schaik.
+\newblock {The Expensive Brain: A framework for explaining evolutionary changes
+  in brain size}.
+\newblock \emph{Journal of Human Evolution}, 57:\penalty0 392--400, 2009.
+\newblock \doi{10.1016/j.jhevol.2009.04.009}.
+
+\bibitem[Kaplan et~al.(2020)Kaplan, McCandlish, Henighan, Brown, Chess, Child,
+  Gray, Radford, Wu, and Amodei]{kaplan2020}
+Jared Kaplan, Sam McCandlish, Tom Henighan, Tom~B. Brown, Benjamin Chess, Rewon
+  Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei.
+\newblock {Scaling Laws for Neural Language Models}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2001.08361}.
+
+\bibitem[Laughlin et~al.(1998)Laughlin, de~Ruyter~van Steveninck, and
+  Anderson]{laughlin1998}
+Simon~B. Laughlin, Rob~R. de~Ruyter~van Steveninck, and John~C. Anderson.
+\newblock {The metabolic cost of neural information}.
+\newblock \emph{Nature Neuroscience}, 1:\penalty0 36--41, 1998.
+\newblock \doi{10.1038/236}.
+
+\bibitem[Li et~al.(2018)Li, Farkhoor, Liu, and Yosinski]{li2018intrinsic}
+Chunyuan Li, Heerad Farkhoor, Rosanne Liu, and Jason Yosinski.
+\newblock {Measuring the Intrinsic Dimension of Objective Landscapes}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1804.08838}.
+
+\bibitem[{Meta}(2024)]{llama31card}
+{Meta}.
+\newblock {Llama 3.1 Model Card}.
+\newblock
+  \url{https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md},
+  2024.
+\newblock Accessed 17 December 2026.
+
+\bibitem[Morris et~al.(2025)Morris, Sitawarin, Guo, Kokhlikyan, Suh, Rush,
+  Chaudhuri, and Mahloujifar]{morris2025}
+John~X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G.~Edward Suh,
+  Alexander~M. Rush, Kamalika Chaudhuri, and Saeed Mahloujifar.
+\newblock {How much do language models memorize?}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.24832}.
+
+\bibitem[Nurk et~al.(2022)Nurk, Koren, Rhie, Rautiainen, Bzikadze, Mikheenko,
+  Vollger, Altemose, Uralsky, Gershman, et~al.]{nurk2022}
+Sergey Nurk, Sergey Koren, Arang Rhie, Mikko Rautiainen, Andrey~V. Bzikadze,
+  Alla Mikheenko, Mitchell~R. Vollger, Nicolas Altemose, Lev Uralsky, Ariel
+  Gershman, et~al.
+\newblock {The complete sequence of a human genome}.
+\newblock \emph{Science}, 376:\penalty0 44--53, 2022.
+\newblock \doi{10.1126/science.abj6987}.
+
+\bibitem[Pakkenberg(2003)]{pakkenberg2003}
+B~Pakkenberg.
+\newblock {Aging and the human neocortex}.
+\newblock \emph{Experimental Gerontology}, 38:\penalty0 95--99, 2003.
+\newblock \doi{10.1016/s0531-5565(02)00151-1}.
+
+\bibitem[Patterson et~al.(2021)Patterson, Gonzalez, Le, Liang, Munguia,
+  Rothchild, So, Texier, and Dean]{patterson2021}
+David Patterson, Joseph Gonzalez, Quoc Le, Chen Liang, Lluis-Miquel Munguia,
+  Daniel Rothchild, David So, Maud Texier, and Jeff Dean.
+\newblock {Carbon Emissions and Large Neural Network Training}, 2021.
+\newblock URL \url{https://arxiv.org/abs/2104.10350}.
+
+\bibitem[Petanjek et~al.(2011)Petanjek, Judaš, Šimić, Rašin, Uylings,
+  Rakic, and Kostović]{petanjek2011}
+Zdravko Petanjek, Miloš Judaš, Goran Šimić, Mladen~Roko Rašin, Harry B.~M.
+  Uylings, Pasko Rakic, and Ivica Kostović.
+\newblock {Extraordinary neoteny of synaptic spines in the human prefrontal
+  cortex}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 108:\penalty0
+  13281--13286, 2011.
+\newblock \doi{10.1073/pnas.1105108108}.
+
+\bibitem[Peter~R.(1979)]{huttenlocher1979}
+Huttenlocher Peter~R.
+\newblock {Synaptic density in human frontal cortex — Developmental changes
+  and effects of aging}.
+\newblock \emph{Brain Research}, 163:\penalty0 195--205, 1979.
+\newblock \doi{10.1016/0006-8993(79)90349-4}.
+
+\bibitem[Plomin and Deary(2014)]{plomin2015}
+R~Plomin and I~J Deary.
+\newblock {Genetics and intelligence differences: five special findings}.
+\newblock \emph{Molecular Psychiatry}, 20:\penalty0 98--108, 2014.
+\newblock \doi{10.1038/mp.2014.105}.
+
+\bibitem[Rands et~al.(2014)Rands, Meader, Ponting, and Lunter]{rands2014}
+Chris~M. Rands, Stephen Meader, Chris~P. Ponting, and Gerton Lunter.
+\newblock {8.2\% of the Human Genome Is Constrained: Variation in Rates of
+  Turnover across Functional Element Classes in the Human Lineage}.
+\newblock \emph{PLoS Genetics}, 10:\penalty0 e1004525, 2014.
+\newblock \doi{10.1371/journal.pgen.1004525}.
+
+\bibitem[Rissanen(1978)]{rissanen1978}
+J.~Rissanen.
+\newblock {Modeling by shortest data description}.
+\newblock \emph{Automatica}, 14:\penalty0 465--471, 1978.
+\newblock \doi{10.1016/0005-1098(78)90005-5}.
+
+\bibitem[Shannon(1948)]{shannon1948}
+C.~E. Shannon.
+\newblock {A Mathematical Theory of Communication}.
+\newblock \emph{Bell System Technical Journal}, 27:\penalty0 379--423, 1948.
+\newblock \doi{10.1002/j.1538-7305.1948.tb01338.x}.
+
+\bibitem[Shuvaev et~al.(2024)Shuvaev, Lachi, Koulakov, and Zador]{shuvaev2024}
+Sergey Shuvaev, Divyansha Lachi, Alexei Koulakov, and Anthony Zador.
+\newblock {Encoding innate ability through a genomic bottleneck}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 121:\penalty0
+  e2409160121, 2024.
+\newblock \doi{10.1073/pnas.2409160121}.
+
+\bibitem[Silva et~al.(2020)Silva, Pratas, and Pinho]{silva2020}
+Milton Silva, Diogo Pratas, and Armando~J Pinho.
+\newblock {Efficient DNA sequence compression with neural networks}.
+\newblock \emph{GigaScience}, 9:\penalty0 giaa119, 2020.
+\newblock \doi{10.1093/gigascience/giaa119}.
+
+\bibitem[Sitzmann et~al.(2020)Sitzmann, Martel, Bergman, Lindell, and
+  Wetzstein]{sitzmann2020}
+Vincent Sitzmann, Julien N.~P. Martel, Alexander~W. Bergman, David~B. Lindell,
+  and Gordon Wetzstein.
+\newblock {Implicit Neural Representations with Periodic Activation Functions},
+  2020.
+\newblock URL \url{https://arxiv.org/abs/2006.09661}.
+
+\bibitem[Sperry(1963)]{sperry1963}
+R.~W. Sperry.
+\newblock {Chemoaffinity In The Orderly Growth Of Nerve Fiber Patterns And
+  Connections}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 50:\penalty0
+  703--710, 1963.
+\newblock \doi{10.1073/pnas.50.4.703}.
+
+\bibitem[Stanley et~al.(2009)Stanley, D'Ambrosio, and Gauci]{stanley2009}
+Kenneth~O. Stanley, David~B. D'Ambrosio, and Jason Gauci.
+\newblock {A Hypercube-Based Encoding for Evolving Large-Scale Neural
+  Networks}.
+\newblock \emph{Artificial Life}, 15:\penalty0 185--212, 2009.
+\newblock \doi{10.1162/artl.2009.15.2.15202}.
+
+\bibitem[Strubell et~al.(2019)Strubell, Ganesh, and McCallum]{strubell2019}
+Emma Strubell, Ananya Ganesh, and Andrew McCallum.
+\newblock {Energy and Policy Considerations for Deep Learning in NLP}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1906.02243}.
+
+\bibitem[Tadros and Lipshitz(2009)]{tadros2009}
+Wael Tadros and Howard~D. Lipshitz.
+\newblock {The maternal-to-zygotic transition: a play in two acts}.
+\newblock \emph{Development}, 136:\penalty0 3033--3042, 2009.
+\newblock \doi{10.1242/dev.033183}.
+
+\bibitem[Touvron et~al.(2023)Touvron, Martin, Stone, Albert, Almahairi, Babaei,
+  Bashlykov, Batra, Bhargava, Bhosale, Bikel, Blecher, et~al.]{touvron2023}
+Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine
+  Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale,
+  Dan Bikel, Lukas Blecher, et~al.
+\newblock {Llama 2: Open Foundation and Fine-Tuned Chat Models}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2307.09288}.
+
+\bibitem[{UCSC Genome Browser}(2026)]{ucschg38}
+{UCSC Genome Browser}.
+\newblock {UCSC Genome Browser hg38 chromosome 21 FASTA (chr21.fa.gz)}.
+\newblock \url{https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/},
+  2026.
+\newblock Accessed 17 December 2026.
+
+\bibitem[Zador(2019)]{zador2019}
+Anthony~M. Zador.
+\newblock {A critique of pure learning and what artificial neural networks can
+  learn from animal brains}.
+\newblock \emph{Nature Communications}, 10:\penalty0 3770, 2019.
+\newblock \doi{10.1038/s41467-019-11786-6}.
+
+\end{thebibliography}
